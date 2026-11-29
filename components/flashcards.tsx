@@ -4,7 +4,7 @@ import {useAcademyContent} from './content-provider';
 import {useEffect,useRef,useState} from 'react';
 import {BookOpen,RotateCcw,Layers} from 'lucide-react';
 
-import {shuffle,filterQuestions} from '../lib/training.mjs';
+import {selectFlashcards,filterQuestions} from '../lib/training.mjs';
 
 import {QuestionSource} from './question-source';
 
@@ -17,7 +17,7 @@ export default function Flashcards({requested,onConsumed}:{requested:{formationI
  useEffect(()=>{if(active)flipButton.current?.focus()},[active,index]);
  function start(ids?:string[]){
   const pool=ids?catalog.questions.filter(q=>q.status==='verified'&&ids.includes(q.id)):filterQuestions(catalog.questions,track,topic,formationId);
-  const selected=shuffle(pool).slice(0,ids?pool.length:size);
+  const selected=selectFlashcards(pool,ids?pool.length:size);
   if(!selected.length){setError('Aucune carte pour cette sélection.');return;}
   setDeck(selected);setIndex(0);setFlipped(false);setAnswers({});setError('');
  }

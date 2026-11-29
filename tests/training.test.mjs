@@ -32,9 +32,9 @@ test('Rejette les questions dupliquées, inconnues, réponses inexistantes et fo
 });
 test('Un examen complet est validé et noté sur trente',()=>{const entries=selectQuestions(questions,'Examen blanc').map(q=>({questionId:q.id,answer:q.correctAnswer}));assert.equal(validateAttempt(questions,{id:'12345678-1234-1234-1234-123456789abc',mode:'Examen blanc',duration:1800,entries}).score,30)});
 
-test('Le catalogue v4 conserve les 500 questions initiales et ajoute 70 questions de formation',()=>{
- assert.equal(catalog.version,4);assert.equal(questions.length,570);
- const initial=questions.filter(q=>!q.formationId);assert.equal(initial.length,500);
+test('Le catalogue v5 conserve le socle et ajoute exactement 1 200 questions',()=>{
+ assert.equal(catalog.version,5);assert.equal(questions.length,1770);
+ const initial=questions.filter(q=>!q.formationId&&!q.batch);assert.equal(initial.length,500);
  for(const track of ['Organisation','Trésorerie'])assert.equal(initial.filter(q=>q.track===track&&q.status==='verified').length,250);
 });
 test('Un examen diversifie les fiches et une session ciblée privilégie des familles distinctes',()=>{
@@ -47,15 +47,15 @@ test('Un examen diversifie les fiches et une session ciblée privilégie des fam
   const cases=questions.filter(q=>q.articleId==='cutoff'&&q.family);
   const picked=selectQuestions(cases,'Par thème','Trésorerie','cutoff');
   const distinct=new Set(cases.map(q=>q.family));
-  assert.equal(new Set(picked.slice(0,distinct.size).map(q=>q.family)).size,distinct.size);
+  assert.equal(new Set(picked.slice(0,distinct.size).map(q=>q.family)).size,Math.min(10,distinct.size));
  }
 });
 
-test('Chaque formation dispose de dix questions avec une référence de page réelle',()=>{
+test('Chaque formation conserve son socle et reçoit les nouveaux cas avec des pages réelles',()=>{
  const formations=JSON.parse(readFileSync(new URL('../content/formations.json',import.meta.url),'utf8'));
  for(const formation of formations){
-  const selected=filterQuestions(questions,'Tous les thèmes','',formation.id);assert.equal(selected.length,10);
-  for(const q of selected){assert.equal(q.track,formation.track);assert.ok(Number.isInteger(q.formationPage)&&q.formationPage>=1&&q.formationPage<=formation.pages);assert.equal(typeof q.kiwiVerified,'boolean');assert.equal(q.formationCheckedAt,'2026-11-27');}
+  const selected=filterQuestions(questions,'Tous les thèmes','',formation.id);assert.equal(selected.length,formation.id==='sde'?60:35);
+  for(const q of selected){assert.equal(q.track,formation.track);assert.ok(Number.isInteger(q.formationPage)&&q.formationPage>=1&&q.formationPage<=formation.pages);assert.equal(typeof q.kiwiVerified,'boolean');assert.equal(q.formationCheckedAt,q.batch?'2026-11-29':'2026-11-27');}
   const quiz=selectQuestions(questions,'Par formation','Tous les thèmes','',[],formation.id);assert.equal(quiz.length,10);assert.ok(quiz.every(q=>q.formationId===formation.id));
   const entries=quiz.map(q=>({questionId:q.id,answer:q.correctAnswer}));assert.equal(validateAttempt(questions,{id:'12345678-1234-1234-1234-123456789abc',mode:'Par formation',duration:120,entries}).score,10);
  }

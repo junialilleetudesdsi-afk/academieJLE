@@ -1,0 +1,420 @@
+{
+  "batch": "cas-croises-2026-11-29",
+  "createdAt": "2026-11-29",
+  "added": 1200,
+  "kiwi": 1000,
+  "formations": 200,
+  "families": 78,
+  "byTrack": {
+    "Organisation": 675,
+    "Trésorerie": 525
+  },
+  "byFormation": {
+    "sde": 50,
+    "poles": 25,
+    "ga": 25,
+    "legal": 25,
+    "mouvement": 25,
+    "tresorerie": 25,
+    "prog": 25
+  },
+  "answerPositions": {
+    "a": 300,
+    "b": 300,
+    "c": 300,
+    "d": 300
+  },
+  "legacySha256": "9d5e333299f82bd77b9e51f0ef9a142eae0c52348995840d34c26e9ce2dd9c0b",
+  "familiesDetail": [
+    {
+      "id": "croise-44561-paiement-partiel",
+      "count": 10,
+      "articleId": "tva"
+    },
+    {
+      "id": "croise-44571-paiement-partiel",
+      "count": 10,
+      "articleId": "tva"
+    },
+    {
+      "id": "croise-adhesion-dossier",
+      "count": 25,
+      "articleId": "adhesion"
+    },
+    {
+      "id": "croise-autonomie",
+      "count": 25,
+      "articleId": "deontologie"
+    },
+    {
+      "id": "croise-avance-integrale-cloture",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-avancement-jeh-pondere",
+      "count": 10,
+      "articleId": "cutoff"
+    },
+    {
+      "id": "croise-avenants-mail",
+      "count": 25,
+      "articleId": "avenants"
+    },
+    {
+      "id": "croise-avoir-apres-recette",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-brc-mois-emission",
+      "count": 10,
+      "articleId": "bordereau-recapitulatif-des-cotisations-brc"
+    },
+    {
+      "id": "croise-budget-frais-sous-traites",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-budget-prix-minimum",
+      "count": 10,
+      "articleId": "bases-et-principes-dune-comptabilite"
+    },
+    {
+      "id": "croise-bv-assiette-date-reference",
+      "count": 10,
+      "articleId": "bv"
+    },
+    {
+      "id": "croise-bv-net-cout-total",
+      "count": 10,
+      "articleId": "bv"
+    },
+    {
+      "id": "croise-bv-rectificatif-net-difference",
+      "count": 10,
+      "articleId": "bv"
+    },
+    {
+      "id": "croise-bv-total-urssaf",
+      "count": 10,
+      "articleId": "bv"
+    },
+    {
+      "id": "croise-cadre-commandes",
+      "count": 25,
+      "articleId": "convention-cadre-cca"
+    },
+    {
+      "id": "croise-cca-abonnement-mois",
+      "count": 10,
+      "articleId": "cutoff"
+    },
+    {
+      "id": "croise-cca-deux-contrats",
+      "count": 10,
+      "articleId": "cutoff"
+    },
+    {
+      "id": "croise-ce-perimetre",
+      "count": 25,
+      "articleId": "convention-detude-ce"
+    },
+    {
+      "id": "croise-contribution-sous-traitance",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-convocations",
+      "count": 25,
+      "articleId": "reunions-2"
+    },
+    {
+      "id": "croise-creance-globale-fin",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-cutoff-impact-resultat",
+      "count": 10,
+      "articleId": "cutoff"
+    },
+    {
+      "id": "croise-erb-deux-decalages",
+      "count": 10,
+      "articleId": "erb"
+    },
+    {
+      "id": "croise-erb-encaissement-double",
+      "count": 10,
+      "articleId": "erb"
+    },
+    {
+      "id": "croise-erb-erreurs-croisees",
+      "count": 10,
+      "articleId": "erb"
+    },
+    {
+      "id": "croise-erb-omission-et-timing",
+      "count": 10,
+      "articleId": "erb"
+    },
+    {
+      "id": "croise-erb-regularisations-compta",
+      "count": 10,
+      "articleId": "erb"
+    },
+    {
+      "id": "croise-erb-report-mois-precedent",
+      "count": 10,
+      "articleId": "erb"
+    },
+    {
+      "id": "croise-erb-solde-bancaire-deduit",
+      "count": 10,
+      "articleId": "erb"
+    },
+    {
+      "id": "croise-erb-solde-flux-et-omission",
+      "count": 10,
+      "articleId": "erb"
+    },
+    {
+      "id": "croise-fae-avec-4191",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-fae-tva-encore-non-facturee",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-fnp-prestation-fournisseur",
+      "count": 10,
+      "articleId": "cutoff"
+    },
+    {
+      "id": "croise-fnp-prevision-vs-realisation",
+      "count": 10,
+      "articleId": "cutoff"
+    },
+    {
+      "id": "croise-forfait-depassement",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-ga-preuves",
+      "count": 25,
+      "articleId": "reunions-2"
+    },
+    {
+      "id": "croise-garantie",
+      "count": 25,
+      "articleId": "proces-verbal-de-recette-final-pvrf"
+    },
+    {
+      "id": "croise-habilitation",
+      "count": 25,
+      "articleId": "signature"
+    },
+    {
+      "id": "croise-jeh-restants-ponderation",
+      "count": 10,
+      "articleId": "cutoff"
+    },
+    {
+      "id": "croise-jeh-solde-et-recette",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-legal-arbitrages",
+      "count": 25,
+      "articleId": "deontologie"
+    },
+    {
+      "id": "croise-licence-choix",
+      "count": 25,
+      "articleId": "licences"
+    },
+    {
+      "id": "croise-mouvement-capitaliser",
+      "count": 25,
+      "articleId": "deontologie"
+    },
+    {
+      "id": "croise-originaux-delegation",
+      "count": 25,
+      "articleId": "signature"
+    },
+    {
+      "id": "croise-pca-hors-avances",
+      "count": 10,
+      "articleId": "cutoff"
+    },
+    {
+      "id": "croise-pedagogie",
+      "count": 25,
+      "articleId": "deontologie"
+    },
+    {
+      "id": "croise-plafond-annuel-restant",
+      "count": 10,
+      "articleId": "bv"
+    },
+    {
+      "id": "croise-plafond-controle-par-rm",
+      "count": 10,
+      "articleId": "bv"
+    },
+    {
+      "id": "croise-plafond-jeh-minimum",
+      "count": 10,
+      "articleId": "bv"
+    },
+    {
+      "id": "croise-poles-cooperation",
+      "count": 25,
+      "articleId": "deontologie"
+    },
+    {
+      "id": "croise-preuve-signature",
+      "count": 25,
+      "articleId": "esign"
+    },
+    {
+      "id": "croise-produit-solde-4191",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-produit-vs-facture-cash",
+      "count": 10,
+      "articleId": "cutoff"
+    },
+    {
+      "id": "croise-prog-transversal",
+      "count": 25,
+      "articleId": "deontologie"
+    },
+    {
+      "id": "croise-recette-documents",
+      "count": 25,
+      "articleId": "proces-verbal-de-recette-final-pvrf"
+    },
+    {
+      "id": "croise-refacturation-tva-mixte",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-resultat-non-cash",
+      "count": 10,
+      "articleId": "bases-et-principes-dune-comptabilite"
+    },
+    {
+      "id": "croise-rgpd-consentement",
+      "count": 25,
+      "articleId": "respecter-le-rgpd-en-cinq-etapes"
+    },
+    {
+      "id": "croise-rgpd-preuves",
+      "count": 25,
+      "articleId": "respecter-le-rgpd-en-cinq-etapes"
+    },
+    {
+      "id": "croise-rm-coherence",
+      "count": 25,
+      "articleId": "recapitulatif-de-mission-rm"
+    },
+    {
+      "id": "croise-rm-statut",
+      "count": 25,
+      "articleId": "recapitulatif-de-mission-rm"
+    },
+    {
+      "id": "croise-sde-conduire",
+      "count": 25,
+      "articleId": "convention-detude-ce"
+    },
+    {
+      "id": "croise-sde-preparer",
+      "count": 25,
+      "articleId": "convention-detude-ce"
+    },
+    {
+      "id": "croise-solde-deux-commandes",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-solde-et-impayes",
+      "count": 10,
+      "articleId": "facturation-dune-etude"
+    },
+    {
+      "id": "croise-sous-traitance",
+      "count": 25,
+      "articleId": "sous-traitance-2"
+    },
+    {
+      "id": "croise-statuts-ri",
+      "count": 25,
+      "articleId": "statuts"
+    },
+    {
+      "id": "croise-transition-2026-2027",
+      "count": 10,
+      "articleId": "tva"
+    },
+    {
+      "id": "croise-tresorerie-pilotage",
+      "count": 25,
+      "articleId": "erb"
+    },
+    {
+      "id": "croise-tva-biens-services-decales",
+      "count": 10,
+      "articleId": "tva"
+    },
+    {
+      "id": "croise-tva-carburants-categories",
+      "count": 10,
+      "articleId": "tva"
+    },
+    {
+      "id": "croise-tva-credit-report",
+      "count": 10,
+      "articleId": "tva"
+    },
+    {
+      "id": "croise-tva-encaissements-mois",
+      "count": 10,
+      "articleId": "tva"
+    },
+    {
+      "id": "croise-tva-exclusions-depenses",
+      "count": 10,
+      "articleId": "tva"
+    },
+    {
+      "id": "croise-tva-mois-complet",
+      "count": 10,
+      "articleId": "tva"
+    },
+    {
+      "id": "croise-tva-solder-credit",
+      "count": 10,
+      "articleId": "tva"
+    },
+    {
+      "id": "croise-votes-regles",
+      "count": 25,
+      "articleId": "reunions-2"
+    }
+  ]
+}

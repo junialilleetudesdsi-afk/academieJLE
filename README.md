@@ -5,7 +5,7 @@ Académie de Junia Lille Études : Next.js / React, Better Auth et PostgreSQL, c
 ## Fonctionnalités
 
 - 35 fiches consultables, recherche dans les textes et filtres organisation/trésorerie.
-- 500 questions, dont 250 en organisation et 250 en trésorerie, une bonne réponse, une explication et un lien Kiwi par question.
+- 1 770 questions : une réponse attendue, une correction expliquée et des références Kiwi ou des pages de formation.
 - Quiz express, entraînement par domaine ou fiche, révision des dernières erreurs.
 - Test blanc pédagogique : 30 questions équilibrées, 30 minutes, correction finale ; les fiches sont diversifiées dans chaque domaine. Format JLE non officiel CNJE.
 - Résultats calculés côté serveur, historique privé par compte, statistiques par domaine.
@@ -58,7 +58,7 @@ Les tests couvrent les invariants du catalogue, la notation, les filtres, la sé
 
 ## Version novembre 2026 : flashcards, process, formations et administration
 
-Les 500 questions alimentent un mode flashcards (domaine/fiche/volume, retournement, auto-évaluation, reprise des cartes à revoir). Ce mode ne crée aucun faux résultat de test. Le sélecteur des parcours disparaît pendant un quiz et sur sa correction, et le focus revient à la question lors du passage à la suivante.
+Les questions alimentent un mode flashcards (domaine/fiche/volume, retournement, auto-évaluation, reprise des cartes à revoir). Ce mode ne crée aucun faux résultat de test. Le sélecteur des parcours disparaît pendant un quiz et sur sa correction, et le focus revient à la question lors du passage à la suivante.
 
 `content/processes.json` contient la cartographie dynamique, 39 process avec lien, un process Présidence « à venir » et les deux accès rapides. Les 41 URL ont été décodées des QR du PDF, puis associées aux blocs par leur position. Les autorisations Google Drive des documents ne changent pas. Un bloc ou une URL peut être modifié dans ce fichier sans refaire le composant.
 
@@ -129,3 +129,9 @@ Le menu est un panneau déroulant avec bouton de fermeture, fond de fermeture, f
 Dans Résultats → Comparaison, les administrateurs peuvent survoler une barre pour afficher tous les membres du pôle et leurs tests, questions et taux de réussite sur la semaine sélectionnée. Un clic garde le panneau ouvert ; il est aussi accessible au clavier et par appui sur téléphone. Les membres sans résultat apparaissent avec zéro test et un taux absent. Le changement de semaine ferme le panneau ; les requêtes interrompues ne remplacent pas les données de la nouvelle sélection.
 
 L’API `/api/activity/members` exige le rôle administrateur en base avant toute lecture et valide un lundi réel ainsi que le pôle. Les bornes de semaine utilisent Europe/Paris, y compris aux changements d’heure. La requête paramétrée renvoie uniquement nom, poste et agrégats de la semaine, sans e-mail, réponses détaillées ni données d’authentification. Les membres ordinaires conservent uniquement les agrégats des pôles.
+
+## Extension du 29 novembre 2026
+
+Le catalogue v5 ajoute 1 000 questions Kiwi et 200 questions de formation, sans nouveau niveau ni filtre de difficulté. Il contient 1 770 questions. Les ajouts couvrent 78 familles de diagnostics croisés et de calculs avec variantes ; ce ne sont pas 1 200 règles différentes. Les 570 questions précédentes restent identiques. Les cas internes sont exclus de l’examen blanc. Les quiz et flashcards courts privilégient des familles distinctes. Les références de formation indiquent toutes les pages utiles.
+
+Méthode, sources et limites : [revue du lot](docs/question-batch-2026-11-29.md). Reconstruction : `python scripts/questions/build.py`.

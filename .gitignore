@@ -6,3 +6,4 @@ node_modules/
 # Supports internes : import dans Neon, jamais dans le dépôt source.
 /private/materials/
 *.zip
+__pycache__/
