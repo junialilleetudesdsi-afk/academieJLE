@@ -58,7 +58,7 @@ Les tests couvrent les invariants du catalogue, la notation, les filtres, la sé
 
 ## Version novembre 2026 : flashcards, process, formations et administration
 
-Les questions alimentent un mode flashcards (domaine/fiche/volume, retournement, auto-évaluation, reprise des cartes à revoir). Ce mode ne crée aucun faux résultat de test. Le sélecteur des parcours disparaît pendant un quiz et sur sa correction, et le focus revient à la question lors du passage à la suivante.
+Une banque dédiée de 253 notions alimente le mode flashcards (domaine/fiche/volume, retournement, auto-évaluation, reprise des cartes à revoir). Ce mode ne crée aucun faux résultat de test. Le sélecteur des parcours disparaît pendant un quiz et sur sa correction, et le focus revient à la question lors du passage à la suivante.
 
 `content/processes.json` contient la cartographie dynamique, 39 process avec lien, un process Présidence « à venir » et les deux accès rapides. Les 41 URL ont été décodées des QR du PDF, puis associées aux blocs par leur position. Les autorisations Google Drive des documents ne changent pas. Un bloc ou une URL peut être modifié dans ce fichier sans refaire le composant.
 
@@ -132,6 +132,12 @@ L’API `/api/activity/members` exige le rôle administrateur en base avant tout
 
 ## Extension du 29 novembre 2026
 
-Le catalogue v5 ajoute 1 000 questions Kiwi et 200 questions de formation, sans nouveau niveau ni filtre de difficulté. Il contient 1 770 questions. Les ajouts couvrent 78 familles de diagnostics croisés et de calculs avec variantes ; ce ne sont pas 1 200 règles différentes. Les 570 questions précédentes restent identiques. Les cas internes sont exclus de l’examen blanc. Les quiz et flashcards courts privilégient des familles distinctes. Les références de formation indiquent toutes les pages utiles.
+Le catalogue v5 ajoute 1 000 questions Kiwi et 200 questions de formation, sans nouveau niveau ni filtre de difficulté. Il contient 1 770 questions. Les ajouts couvrent 78 familles de diagnostics croisés et de calculs avec variantes ; ce ne sont pas 1 200 règles différentes. Les 570 questions précédentes restent identiques. Les cas internes sont exclus de l’examen blanc. Les quiz courts privilégient des familles distinctes ; les flashcards sont réservées aux notions. Les références de formation indiquent toutes les pages utiles.
 
 Méthode, sources et limites : [revue du lot](docs/question-batch-2026-11-29.md). Reconstruction : `python scripts/questions/build.py`.
+
+### Flashcards : notions uniquement
+
+`content/flashcards.json` contient 253 cartes de notions, rédigées séparément des 1 770 QCM. Le recto interroge une règle, une définition ou une formule ; le verso donne une réponse autonome et une précision. Aucun nouveau QCM ne devient automatiquement une carte. Les cas concrets, calculs d’application et diagnostics croisés restent dans les quiz. Les cartes gardent les références Kiwi et les pages de formation des questions sources.
+
+Reconstruction : `python scripts/build-flashcards.py`. Le registre référence des questions précises, avec reformulation du recto et du verso lorsque nécessaire ; il ne sélectionne pas de nouvelles questions par mots-clés. Le compteur et « Toutes les notions » utilisent le nombre de cartes de la sélection.

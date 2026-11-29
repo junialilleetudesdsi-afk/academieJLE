@@ -1,6 +1,6 @@
 # Banque de questions — revue du lot du 29 novembre 2026
 
-Le catalogue v5 contient **1 770 questions** : les 570 précédentes, conservées à l’identique, et **1 200 ajouts**. Aucun niveau ni filtre supplémentaire n’est ajouté à l’interface, conformément à la demande de JLE. Les ajouts alimentent les parcours et flashcards existants.
+Le catalogue v5 contient **1 770 questions** : les 570 précédentes, conservées à l’identique, et **1 200 ajouts**. Aucun niveau ni filtre supplémentaire n’est ajouté à l’interface, conformément à la demande de JLE. Après la correction demandée par JLE, les cas ajoutés alimentent les quiz ; les flashcards utilisent une banque indépendante de notions.
 
 ## Composition
 
@@ -10,7 +10,7 @@ Le catalogue v5 contient **1 770 questions** : les 570 précédentes, conservée
 | Kiwi — trésorerie | 500 | 50 familles de calcul, dix jeux de données par famille |
 | Formations internes | 200 | Huit familles de diagnostics croisés, avec références de pages |
 
-Ces questions représentent **78 familles** de raisonnement, pas 1 200 règles différentes ni des sujets officiels CNJE. Une permutation A/B d’une même paire n’est pas comptée deux fois. Les sessions courtes privilégient des familles distinctes ; une grande série de flashcards peut ensuite utiliser leurs variantes. Les diagnostics proposent quatre qualifications possibles des deux décisions indépendantes. Les corrections expliquent chaque décision ou les étapes du calcul. Les bonnes réponses sont réparties à raison de 300 par position.
+Ces questions représentent **78 familles** de raisonnement, pas 1 200 règles différentes ni des sujets officiels CNJE. Une permutation A/B d’une même paire n’est pas comptée deux fois. Les quiz courts privilégient des familles distinctes. Les exemples et leurs variantes ne sont plus proposés comme flashcards. Les diagnostics proposent quatre qualifications possibles des deux décisions indépendantes. Les corrections expliquent chaque décision ou les étapes du calcul. Les bonnes réponses sont réparties à raison de 300 par position.
 
 ## Vérification des sources
 
@@ -64,7 +64,7 @@ Les liens sont affichés avec les corrections ; les cas TVA et facturation compo
 | Trésorerie | 25 | 6, 14, 32–33 |
 | ProG 2023 | 25 | 33–37 |
 
-Les questions internes portent sur la qualification des études, les relectures, la coordination, le budget, la traçabilité, la passation et l’amélioration continue. Leur champ `kiwiVerified: false` évite de transformer une pratique JLE en règle générale d’examen blanc. Elles restent disponibles dans les quiz de formation et les flashcards. Les références de pages correspondent aux numéros physiques des PDF fournis.
+Les questions internes portent sur la qualification des études, les relectures, la coordination, le budget, la traçabilité, la passation et l’amélioration continue. Leur champ `kiwiVerified: false` évite de transformer une pratique JLE en règle générale d’examen blanc. Ces cas restent disponibles dans les quiz de formation ; les flashcards de formation sont rédigées séparément sous forme de notions. Les références de pages correspondent aux numéros physiques des PDF fournis.
 
 Les anciens seuils, les chiffres historiques du Mouvement, les noms de responsables, les objectifs des anciens mandats et les raccourcis erronés sur signatures, TVA ou acomptes ne sont pas repris comme vérités actuelles. Les PDF et transcriptions complètes restent hors du dépôt public.
 
@@ -75,3 +75,7 @@ Exécuter `python scripts/questions/build.py`. Les fichiers voisins contiennent 
 Les tests vérifient volumes, sources, pages, quatre options distinctes, unicité des énoncés et des paires, équilibre des réponses, conservation exacte des anciennes questions, notation et diversité des séries. Des contrôles indépendants couvrent notamment soldes, FAE et plafonds. TypeScript et la compilation de production complètent la vérification technique.
 
 Cette banque pédagogique n’est pas une certification juridique ni une validation indépendante CNJE. Les règles datées doivent être révisées lors des prochaines évolutions du Mouvement.
+
+## Correction du périmètre des flashcards
+
+La banque `content/flashcards.json` contient désormais 253 notions explicites, rattachées aux sources du catalogue. Les cas pratiques de ce lot sont exclus des flashcards, y compris lors de la reprise des cartes à revoir. Une nouvelle question ne crée aucune carte par défaut. Les anciennes applications chiffrées conservées dans le registre ont été réécrites en formules générales. La banque de quiz et les résultats enregistrés ne sont pas modifiés.

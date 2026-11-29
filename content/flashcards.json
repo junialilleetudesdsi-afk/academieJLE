@@ -1,0 +1,1520 @@
+[
+  {
+    "questionId": "q001",
+    "prompt": "Quel lien avec les enseignements fonde la valeur pédagogique d’une étude ?",
+    "answer": "Elle mobilise des enseignements dispensés et évalués dans l’établissement.",
+    "explanation": "Le rattachement aux enseignements et le travail intellectuel fondent la valeur pédagogique. La demande commerciale ne suffit pas."
+  },
+  {
+    "questionId": "q002",
+    "prompt": "Une phase sans valeur pédagogique propre peut-elle être intégrée à une étude ?",
+    "answer": "Oui, si elle est nécessaire aux phases apportant une valeur pédagogique.",
+    "explanation": "La dérogation porte sur une phase nécessaire à la réalisation des phases pédagogiques ; elle ne permet pas une simple mise à disposition de main-d’œuvre."
+  },
+  {
+    "questionId": "q003",
+    "prompt": "Qu’est-ce que le risque de subordination de l’intervenant ?",
+    "answer": "Le risque qu’il soit placé sous un pouvoir de direction et de contrôle de ses conditions de travail.",
+    "explanation": "Le client comme la Junior doivent préserver son autonomie. Le suivi des livrables et l’accompagnement ne doivent pas devenir un fonctionnement salarié."
+  },
+  {
+    "questionId": "q004",
+    "prompt": "L’absence de subordination concerne les relations de l’intervenant avec…",
+    "answer": "Le client et la Junior.",
+    "explanation": "La Junior ne doit pas davantage se comporter comme un employeur dans l’organisation du travail de l’intervenant."
+  },
+  {
+    "questionId": "q005",
+    "prompt": "Pourquoi comparer les documents client et intervenant ?",
+    "answer": "Pour vérifier la cohérence des missions, délais et JEH.",
+    "explanation": "Les engagements doivent être compatibles tout au long de l’étude. Le prix client et la rétribution ne se confondent pas."
+  },
+  {
+    "questionId": "q006",
+    "prompt": "Quel message respecte le positionnement d’une Junior ?",
+    "answer": "Une association étudiante réalisant des études à vocation pédagogique.",
+    "explanation": "La transparence sur la nature étudiante et pédagogique fait partie de la déontologie."
+  },
+  {
+    "questionId": "q007",
+    "prompt": "En cas de contradiction entre statuts et règlement intérieur, quel texte prévaut ?",
+    "answer": "Les statuts.",
+    "explanation": "Le RI précise les statuts ; il ne peut déroger à leurs dispositions."
+  },
+  {
+    "questionId": "q008",
+    "prompt": "Où trouve-t-on normalement les instances de l’association et leurs pouvoirs ?",
+    "answer": "Dans les statuts.",
+    "explanation": "Les statuts structurent la gouvernance et définissent les compétences des organes."
+  },
+  {
+    "questionId": "q009",
+    "prompt": "Quand un futur adhérent doit-il avoir accès aux statuts et au RI ?",
+    "answer": "Avant de signer son bulletin d’adhésion.",
+    "explanation": "Il doit pouvoir connaître les règles auxquelles son adhésion l’engage."
+  },
+  {
+    "questionId": "q010",
+    "prompt": "Comment déterminer la procédure de modification des statuts ?",
+    "answer": "En appliquant les dispositions des statuts en vigueur.",
+    "explanation": "Le type d’assemblée, les majorités et les formalités internes dépendent du texte applicable ; on ne doit pas inventer une règle universelle."
+  },
+  {
+    "questionId": "q011",
+    "prompt": "Quelle affirmation sur le RI est correcte pour une Junior membre du mouvement ?",
+    "answer": "Il est demandé par la CNJE, sans être une obligation légale universelle de toute association.",
+    "explanation": "Il faut distinguer exigence du mouvement et obligation légale générale. Le RI règle le fonctionnement interne."
+  },
+  {
+    "questionId": "q012",
+    "prompt": "L’exercice comptable correspond-il obligatoirement au mandat ?",
+    "answer": "Non, ces deux périodes peuvent être différentes.",
+    "explanation": "Le mandat est une période de gouvernance ; l’exercice comptable sert à établir les comptes annuels."
+  },
+  {
+    "questionId": "q013",
+    "prompt": "Un membre actif peut-il aussi être intervenant ?",
+    "answer": "Oui, en respectant les procédures applicables à ces deux statuts.",
+    "explanation": "Kiwi autorise le cumul, tout en distinguant les modalités et les conditions de chaque statut."
+  },
+  {
+    "questionId": "q014",
+    "prompt": "La carte étudiante du dossier doit être actualisée…",
+    "answer": "Pour chaque nouvelle année scolaire couverte par l’adhésion.",
+    "explanation": "La preuve doit établir que le membre étudie bien dans l’établissement pour l’année en cours."
+  },
+  {
+    "questionId": "q015",
+    "prompt": "Peut-on prélever la cotisation d’adhésion sur le BV ?",
+    "answer": "Non, la cotisation ne doit pas être déduite du BV.",
+    "explanation": "Kiwi interdit cette déduction : l’adhésion et la rétribution doivent être traitées séparément."
+  },
+  {
+    "questionId": "q016",
+    "prompt": "Quel document formalise l’engagement du membre à respecter statuts et RI ?",
+    "answer": "Le bulletin d’adhésion signé.",
+    "explanation": "Le bulletin matérialise l’adhésion ; les autres étapes prévues par les statuts restent également nécessaires."
+  },
+  {
+    "questionId": "q017",
+    "prompt": "Quelle condition relative au numéro de sécurité sociale faut-il vérifier avant un BV ?",
+    "answer": "Disposer du numéro et des justificatifs requis pour établir valablement le BV.",
+    "explanation": "Le numéro requis doit figurer sur le BV. Les cas étrangers doivent suivre une procédure spécifique, jamais un numéro inventé."
+  },
+  {
+    "questionId": "q018",
+    "prompt": "Pourquoi conserver la preuve de validation de chaque adhésion ?",
+    "answer": "Pour démontrer le respect de la procédure des statuts et du RI.",
+    "explanation": "Une signature seule ne remplace pas les autres étapes de validation prévues par les textes de l’association."
+  },
+  {
+    "questionId": "q019",
+    "prompt": "Un deuxième avenant annule-t-il automatiquement le premier ?",
+    "answer": "Non, les avenants se cumulent sauf disposition contraire explicite.",
+    "explanation": "Chaque avenant modifie les points qu’il vise. Il faut lire ensemble le contrat et ses modifications."
+  },
+  {
+    "questionId": "q020",
+    "prompt": "Un report de délai peut-il être validé par e-mail ?",
+    "answer": "Oui, sous les conditions prévues par les CGE et avec un consentement explicite.",
+    "explanation": "La fiche autorise certains avenants par e-mail mais exige un cadre contractuel et un accord traçable."
+  },
+  {
+    "questionId": "q021",
+    "prompt": "Quelle modification ne peut pas utiliser le simple dispositif d’avenant par e-mail décrit par Kiwi ?",
+    "answer": "Une modification de la méthodologie.",
+    "explanation": "Les modifications méthodologiques, comme les ruptures, nécessitent le formalisme d’avenant approprié."
+  },
+  {
+    "questionId": "q022",
+    "prompt": "Que vérifier dans les engagements étudiants après un avenant client ?",
+    "answer": "Vérifier et adapter les engagements correspondants avec les intervenants.",
+    "explanation": "La cohérence documentaire doit rester assurée des deux côtés de l’étude."
+  },
+  {
+    "questionId": "q023",
+    "prompt": "Où conserver un accord de modification reçu par e-mail ?",
+    "answer": "Dans les archives partagées de la Junior avec les références de l’étude.",
+    "explanation": "L’accord doit rester accessible après la passation et pouvoir être rattaché à l’étude."
+  },
+  {
+    "questionId": "q024",
+    "prompt": "Quel document formalise une rupture anticipée d’étude ?",
+    "answer": "Un avenant de rupture adapté.",
+    "explanation": "La rupture doit être formalisée comme telle ; elle ne constitue pas la recette d’un livrable final non réalisé."
+  },
+  {
+    "questionId": "q025",
+    "prompt": "Le tampon de l’entreprise suffit-il à engager le client ?",
+    "answer": "Non, il ne remplace pas une signature par une personne habilitée.",
+    "explanation": "La marque commerciale n’établit pas à elle seule le consentement d’un représentant habilité."
+  },
+  {
+    "questionId": "q026",
+    "prompt": "Quel élément faut-il vérifier chez le signataire client ?",
+    "answer": "Son pouvoir de représenter l’entreprise ou une délégation valable.",
+    "explanation": "L’enjeu est sa capacité à engager la personne morale, à vérifier notamment avec les éléments officiels et délégations."
+  },
+  {
+    "questionId": "q027",
+    "prompt": "Une délégation de signature rend-elle le délégant irresponsable des engagements pris ?",
+    "answer": "Non, elle ne supprime pas sa responsabilité.",
+    "explanation": "La délégation encadre la faculté de signer ; elle ne transfère pas simplement toute responsabilité."
+  },
+  {
+    "questionId": "q028",
+    "prompt": "Quel ensemble décrit utilement une délégation de signature ?",
+    "answer": "Identité des parties, périmètre et durée, avec leur engagement formalisé.",
+    "explanation": "Un périmètre explicite permet de vérifier que le document signé entre dans les pouvoirs délégués."
+  },
+  {
+    "questionId": "q029",
+    "prompt": "Comment conserver un document signé électroniquement ?",
+    "answer": "Conserver le fichier électronique original et ses éléments de preuve.",
+    "explanation": "L’impression ne conserve pas les propriétés de vérification de la signature électronique."
+  },
+  {
+    "questionId": "q030",
+    "prompt": "La mention « lu et approuvé » remplace-t-elle une signature ?",
+    "answer": "Non, elle ne remplace pas la signature.",
+    "explanation": "Les marques d’engagement accessoires ne doivent pas être confondues avec l’identification et le consentement portés par la signature."
+  },
+  {
+    "questionId": "q031",
+    "prompt": "Une image de signature constitue-t-elle à elle seule une signature électronique sécurisée ?",
+    "answer": "Non, l’image seule ne fournit pas les garanties attendues.",
+    "explanation": "Il faut un mécanisme de signature et des preuves vérifiables, pas uniquement un dessin."
+  },
+  {
+    "questionId": "q032",
+    "prompt": "Selon Kiwi, quel niveau convient à une convention d’étude sensible ?",
+    "answer": "Qualifiée ou avancée reposant sur un certificat qualifié.",
+    "explanation": "La fiche distingue les documents sensibles et impose un niveau supérieur à une signature simple."
+  },
+  {
+    "questionId": "q033",
+    "prompt": "Pourquoi vérifier le niveau de signature plutôt que le seul nom du prestataire ?",
+    "answer": "Une même solution peut proposer plusieurs niveaux ; il faut contrôler celui effectivement utilisé.",
+    "explanation": "Une même solution peut proposer plusieurs niveaux de signature. Le prix ou la marque ne prouve pas le niveau."
+  },
+  {
+    "questionId": "q034",
+    "prompt": "Quel contrôle permet d’aller au-delà de l’apparence visuelle d’un PDF signé ?",
+    "answer": "Vérifier la signature et son niveau avec un outil adapté tel que DSS.",
+    "explanation": "Le contrôle porte sur les propriétés techniques et les preuves, pas sur la présence d’un dessin de signature."
+  },
+  {
+    "questionId": "q035",
+    "prompt": "Un logiciel gratuit peut-il être utilisé automatiquement dans une étude facturée ?",
+    "answer": "Non, il faut vérifier que sa licence autorise cet usage.",
+    "explanation": "Gratuit décrit le prix ; la licence détermine les usages autorisés."
+  },
+  {
+    "questionId": "q036",
+    "prompt": "Une version d’essai payante à terme est utilisable commercialement pendant l’essai…",
+    "answer": "Seulement si ses conditions l’autorisent.",
+    "explanation": "Le droit d’usage doit être vérifié dans les conditions de la version concernée."
+  },
+  {
+    "questionId": "q037",
+    "prompt": "Quelles précautions encadrent un prêt de licence par le client ?",
+    "answer": "Vérifier les droits et formaliser la mise à disposition.",
+    "explanation": "Le client ne peut pas accorder des droits qu’il ne possède pas ; le prêt doit être encadré et prouvé."
+  },
+  {
+    "questionId": "q038",
+    "prompt": "L’exception concernant certaines licences éducatives Microsoft couvre-t-elle automatiquement Azure ?",
+    "answer": "Non, Azure est exclu de cette exception dans la fiche Kiwi.",
+    "explanation": "La fiche précise explicitement cette limite ; les exceptions ne doivent pas être généralisées."
+  },
+  {
+    "questionId": "q039",
+    "prompt": "Dans quelle catégorie fiscale se situent les honoraires de l’intervenant ?",
+    "answer": "Les bénéfices non commerciaux (BNC).",
+    "explanation": "La rétribution des études est constituée d’honoraires relevant des BNC, et non d’un salaire."
+  },
+  {
+    "questionId": "q040",
+    "prompt": "Quelle formule décrit l’assiette forfaitaire pour n JEH ?",
+    "answer": "4 × SMIC horaire de référence × n.",
+    "explanation": "La base sociale est forfaitaire et dépend du nombre de JEH et du SMIC de référence."
+  },
+  {
+    "questionId": "q041",
+    "prompt": "Quel SMIC horaire retenir pour un BV émis pendant l’année N ?",
+    "answer": "Celui du 1er janvier de l’année N.",
+    "explanation": "La référence est le 1er janvier de l’année d’émission du BV. Une hausse en cours d’année ne change pas cette référence."
+  },
+  {
+    "questionId": "q042",
+    "prompt": "Les revalorisations du SMIC en cours d’année modifient-elles la référence annuelle de l’assiette des BV ?",
+    "answer": "Non, la référence reste le SMIC du 1er janvier.",
+    "explanation": "La règle de référence annuelle évite de recalculer l’assiette au fil des revalorisations."
+  },
+  {
+    "questionId": "q043",
+    "prompt": "Quel événement rattache le BV à une période de déclaration sociale ?",
+    "answer": "Son émission.",
+    "explanation": "Il ne faut pas confondre BV émis et BV payés dans le suivi social."
+  },
+  {
+    "questionId": "q044",
+    "prompt": "Quelle durée d’archivage Kiwi indique-t-il pour les BV ?",
+    "answer": "À vie.",
+    "explanation": "La conservation longue protège notamment la traçabilité des droits des intervenants."
+  },
+  {
+    "questionId": "q045",
+    "prompt": "Quelles conditions cumulatives encadrent normalement la rétribution d’un intervenant ?",
+    "answer": "Un dossier complet, un PVR signé et la facture correspondante émise et réglée.",
+    "explanation": "Les conditions sont cumulatives dans le processus habituel. Les exceptions doivent être traitées selon le cadre CNJE."
+  },
+  {
+    "questionId": "q046",
+    "prompt": "Qui doit valider un éventuel versement exceptionnel avant paiement client ?",
+    "answer": "Le pôle Conseil, dans le cadre des exceptions prévues par la CNJE.",
+    "explanation": "La fiche prévoit un encadrement spécifique des exceptions, pas une liberté générale d’avance."
+  },
+  {
+    "questionId": "q047",
+    "prompt": "Quel plafond brut de rétribution par JEH la fiche BV indique-t-elle pour 2026 ?",
+    "answer": "320 €.",
+    "explanation": "Le plafond 2026 porte sur la rétribution brute de l’intervenant. Il ne doit pas être confondu avec le prix client."
+  },
+  {
+    "questionId": "q048",
+    "prompt": "La signature de l’intervenant sur le BV est-elle nécessaire selon la fiche ?",
+    "answer": "Non, le BV n’a pas à être signé par l’intervenant.",
+    "explanation": "La fiche BV distingue ce document des engagements contractuels signés en amont."
+  },
+  {
+    "questionId": "q050",
+    "prompt": "Quelle différence entre assiette sociale et rétribution brute ?",
+    "answer": "L’assiette sociale est forfaitaire, calculée à partir des JEH et du SMIC de référence ; elle ne se confond pas avec le brut convenu.",
+    "explanation": "La base sociale, le brut intervenant et le montant facturé sont trois grandeurs différentes."
+  },
+  {
+    "questionId": "q051",
+    "prompt": "Pour une prestation française soumise au taux normal, quel taux de TVA appliquer ?",
+    "answer": "20 %.",
+    "explanation": "La fiche indique le taux normal de 20 %. La question exclut volontairement les cas internationaux ou particuliers."
+  },
+  {
+    "questionId": "q052",
+    "prompt": "Sous le régime sur les encaissements décrit par Kiwi, quand la TVA collectée devient-elle exigible ?",
+    "answer": "Lors de l’encaissement du paiement client.",
+    "explanation": "L’exigibilité est liée au paiement, ce qui évite d’avancer au fisc une taxe encore non encaissée."
+  },
+  {
+    "questionId": "q053",
+    "prompt": "Quelles formules relient montant HT, TVA et montant TTC ?",
+    "answer": "TVA = HT × taux ; TTC = HT × (1 + taux) ; HT = TTC ÷ (1 + taux).",
+    "explanation": "Le taux s’exprime sous forme décimale. Appliquer directement le taux au TTC ne permet pas de retrouver la TVA incluse."
+  },
+  {
+    "questionId": "q054",
+    "prompt": "Comment calculer le solde de TVA en tenant compte d’un crédit antérieur ?",
+    "answer": "Solde = TVA collectée exigible − TVA déductible admissible − crédit antérieur à imputer.",
+    "explanation": "Un solde positif est une TVA à payer ; un solde négatif constitue un crédit de TVA, selon les règles de déclaration applicables."
+  },
+  {
+    "questionId": "q055",
+    "prompt": "Dans quelle situation constate-t-on un crédit de TVA ?",
+    "answer": "Lorsque la TVA déductible admissible et le crédit antérieur à imputer dépassent la TVA collectée exigible.",
+    "explanation": "Un crédit de TVA est un droit fiscal à reporter ou à traiter selon les conditions applicables ; ce n’est pas un bénéfice comptable."
+  },
+  {
+    "questionId": "q056",
+    "prompt": "La TVA sur le transport de personnes est-elle en principe déductible pour la Junior ?",
+    "answer": "Non, le transport de personnes fait partie des exclusions.",
+    "explanation": "L’intérêt professionnel du déplacement ne supprime pas cette exclusion."
+  },
+  {
+    "questionId": "q057",
+    "prompt": "La TVA sur l’hébergement des membres est-elle en principe déductible ?",
+    "answer": "Non.",
+    "explanation": "La fiche exclut l’hébergement des membres ; elle distingue d’autres situations et les repas facturés séparément."
+  },
+  {
+    "questionId": "q058",
+    "prompt": "Quel dispositif correspond au double contrôle de TVA recommandé ?",
+    "answer": "Deux outils et deux acteurs différents.",
+    "explanation": "Confronter le suivi à la comptabilité avec une autre personne rend le contrôle plus indépendant."
+  },
+  {
+    "questionId": "q059",
+    "prompt": "Pourquoi archiver les grands livres des comptes de TVA avec la déclaration ?",
+    "answer": "Pour conserver une preuve du contrôle réalisé.",
+    "explanation": "Ils permettent de justifier les rapprochements entre le suivi et la comptabilité."
+  },
+  {
+    "questionId": "q060",
+    "prompt": "Une cotisation sans contrepartie directe est-elle soumise à TVA selon la fiche ?",
+    "answer": "Non, en principe.",
+    "explanation": "La présence ou l’absence de contrepartie est déterminante ; le moyen de paiement n’est pas ce critère."
+  },
+  {
+    "questionId": "q061",
+    "prompt": "La TVA récupérable sur un achat est-elle une charge définitive de la Junior ?",
+    "answer": "Non, elle est distincte de la charge hors taxe.",
+    "explanation": "Il faut distinguer TVA récupérable et TVA non déductible, cette dernière restant dans le coût de la dépense."
+  },
+  {
+    "questionId": "q063",
+    "prompt": "Quel principe justifie les cut-off ?",
+    "answer": "L’indépendance des exercices.",
+    "explanation": "Chaque exercice doit supporter les charges et produits qui lui correspondent."
+  },
+  {
+    "questionId": "q064",
+    "prompt": "Quelles classes de comptes composent le bilan ?",
+    "answer": "Les classes 1 à 5.",
+    "explanation": "Les classes 6 et 7 composent le compte de résultat."
+  },
+  {
+    "questionId": "q065",
+    "prompt": "À quoi correspond une charge constatée d’avance (CCA) ?",
+    "answer": "À une charge déjà comptabilisée qui concerne un exercice futur.",
+    "explanation": "La charge est transférée à l’exercice auquel elle se rapporte."
+  },
+  {
+    "questionId": "q066",
+    "prompt": "À quoi correspond une facture à établir (FAE) ?",
+    "answer": "À un produit déjà acquis à l’exercice mais pas encore facturé.",
+    "explanation": "La facture à établir rattache au bon exercice le produit déjà acquis."
+  },
+  {
+    "questionId": "q067",
+    "prompt": "Quel compte correspond aux charges constatées d’avance ?",
+    "answer": "486.",
+    "explanation": "Le compte 486 porte les CCA ; 487 correspond aux produits constatés d’avance."
+  },
+  {
+    "questionId": "q068",
+    "prompt": "Quel compte correspond aux produits constatés d’avance ?",
+    "answer": "487.",
+    "explanation": "Le produit enregistré doit être rattaché à une période future."
+  },
+  {
+    "questionId": "q069",
+    "prompt": "Que signifie extourner une écriture de cut-off ?",
+    "answer": "Passer son écriture inverse au début de l’exercice suivant.",
+    "explanation": "L’extourne évite le double rattachement lorsque les opérations se poursuivent sur l’exercice suivant."
+  },
+  {
+    "questionId": "q070",
+    "prompt": "Quelle formule permet de calculer une CCA pour une charge répartie uniformément par mois ?",
+    "answer": "CCA = charge comptabilisée × nombre de mois concernant l’exercice futur ÷ durée totale couverte en mois.",
+    "explanation": "La charge doit être rattachée à la période réellement consommée ; la seule date de paiement ne détermine pas cette répartition."
+  },
+  {
+    "questionId": "q071",
+    "prompt": "À quoi correspond une facture non parvenue (FNP) ?",
+    "answer": "À une charge rattachable à l’exercice dont la facture fournisseur n’est pas encore parvenue à la clôture.",
+    "explanation": "La FNP permet de rattacher une charge déjà engagée à l’exercice concerné."
+  },
+  {
+    "questionId": "q072",
+    "prompt": "Pourquoi documenter l’avancement réel d’une étude à la clôture ?",
+    "answer": "Pour justifier la part de produit et de charge rattachée à l’exercice.",
+    "explanation": "Les cut-off doivent traduire l’activité effective et rester vérifiables."
+  },
+  {
+    "questionId": "q073",
+    "prompt": "Que rapproche principalement un ERB ?",
+    "answer": "Le relevé bancaire et le compte comptable 512.",
+    "explanation": "Il confronte la banque à son enregistrement comptable."
+  },
+  {
+    "questionId": "q074",
+    "prompt": "Pourquoi un écart entre le relevé bancaire et le compte 512 n’est-il pas forcément une erreur ?",
+    "answer": "Il peut provenir d’un décalage entre la comptabilisation d’une opération et son apparition à la banque.",
+    "explanation": "Il faut expliquer l’écart : une opération enregistrée peut ne pas encore apparaître à la banque."
+  },
+  {
+    "questionId": "q075",
+    "prompt": "Quelle fréquence Kiwi recommande-t-il pour le rapprochement bancaire courant ?",
+    "answer": "Mensuelle.",
+    "explanation": "Il s’agit d’une recommandation de contrôle régulier, et non de la formulation d’une fréquence légale universelle."
+  },
+  {
+    "questionId": "q076",
+    "prompt": "Comment traiter les opérations comptabilisées mais pas encore apparues en banque dans un ERB ?",
+    "answer": "Les conserver parmi les décalages justifiés et les suivre jusqu’à leur dénouement.",
+    "explanation": "Le décalage doit être suivi et justifié, pas effacé artificiellement."
+  },
+  {
+    "questionId": "q077",
+    "prompt": "Depuis la mise à jour Kiwi du 12 septembre 2026, quand émettre la facture liée au PVR ?",
+    "answer": "Au moment de l’émission du PVR.",
+    "explanation": "La mise à jour corrige l’ancien processus d’attente de signature, pour respecter les délais de facturation."
+  },
+  {
+    "questionId": "q078",
+    "prompt": "Une facture de solde reste-t-elle obligatoire lorsque le reste à payer est nul ?",
+    "answer": "Oui, même lorsque le montant restant à payer est nul.",
+    "explanation": "L’actualité de septembre 2026 précise explicitement cette obligation de clôture documentaire."
+  },
+  {
+    "questionId": "q079",
+    "prompt": "L’instance doit-elle convoquer un membre qui n’a pas le droit de vote ?",
+    "answer": "Oui, s’il fait partie des destinataires prévus pour cette instance.",
+    "explanation": "Convocation et droit de vote sont deux questions distinctes. Les membres concernés par les règles de convocation doivent être invités."
+  },
+  {
+    "questionId": "q080",
+    "prompt": "Où vérifier qui a compétence pour convoquer un conseil d’administration ?",
+    "answer": "Dans les statuts et le règlement intérieur.",
+    "explanation": "La procédure de convocation dépend des textes de l’association. Le titre de secrétaire ou de trésorier ne suffit pas à créer ce pouvoir."
+  },
+  {
+    "questionId": "q081",
+    "prompt": "Pourquoi communiquer l’ordre du jour avant une assemblée ?",
+    "answer": "Pour permettre aux membres de se préparer aux délibérations et aux votes.",
+    "explanation": "L’ordre du jour permet aux membres de savoir sur quoi l’instance va délibérer avant la réunion."
+  },
+  {
+    "questionId": "q082",
+    "prompt": "Que mesure le quorum ?",
+    "answer": "Le niveau de présence ou de représentation nécessaire pour délibérer.",
+    "explanation": "Le quorum ouvre la possibilité de délibérer. Il ne dit pas à lui seul si une résolution est adoptée."
+  },
+  {
+    "questionId": "q083",
+    "prompt": "Que permet une procuration valable donnée par un membre absent ?",
+    "answer": "Un autre votant peut voter au nom du membre absent selon les règles applicables.",
+    "explanation": "La procuration permet la représentation d’un votant. Il faut respecter les modalités prévues par les statuts."
+  },
+  {
+    "questionId": "q084",
+    "prompt": "Quel élément doit figurer dans le procès-verbal pour chaque résolution votée ?",
+    "answer": "Le texte de la résolution, la répartition des votes et son adoption ou son rejet.",
+    "explanation": "Le procès-verbal doit rendre possible la vérification de la décision et du résultat du vote."
+  },
+  {
+    "questionId": "q085",
+    "prompt": "À quoi sert la feuille de présence d’une assemblée ?",
+    "answer": "À distinguer présents, représentés et absents pour vérifier notamment le quorum.",
+    "explanation": "Elle facilite le calcul du quorum et de la majorité. Les procurations doivent pouvoir être reliées au décompte."
+  },
+  {
+    "questionId": "q086",
+    "prompt": "Que vérifier avant d’organiser un scrutin électronique en AG ?",
+    "answer": "Que les statuts prévoient explicitement ce mode et ses modalités.",
+    "explanation": "Le choix d’un outil ne crée pas une autorisation statutaire. Vérifier le mode de scrutin avant d’envoyer la convocation."
+  },
+  {
+    "questionId": "q087",
+    "prompt": "Que doit permettre de retrouver le PV d’une modification statutaire ?",
+    "answer": "Les modifications exactes votées et les éléments justifiant leur adoption.",
+    "explanation": "Le procès-verbal doit permettre de retrouver la modification exacte et d’en justifier l’adoption."
+  },
+  {
+    "questionId": "q088",
+    "prompt": "Comment identifier le budget réellement soumis au vote d’une assemblée ?",
+    "answer": "Le joindre en annexe du PV ou le désigner par une référence précise permettant de retrouver sa version.",
+    "explanation": "L’annexe ou la référence précise permet de retrouver la version effectivement soumise au vote."
+  },
+  {
+    "questionId": "q089",
+    "prompt": "Quels dirigeants déclarer lorsque les statuts confient la gestion de l’association au CA ?",
+    "answer": "L’ensemble des membres de cet organe de gestion.",
+    "explanation": "La notion de dirigeant dépend de l’organe de gestion prévu par les statuts. Si c’est le CA, la déclaration ne se limite pas au bureau."
+  },
+  {
+    "questionId": "q090",
+    "prompt": "Pour une association loi 1901, dans quel délai déclarer un changement de dirigeants ?",
+    "answer": "Dans les trois mois.",
+    "explanation": "Le délai de droit commun est de trois mois. Conserver la délibération et le récépissé avec les documents associatifs."
+  },
+  {
+    "questionId": "q091",
+    "prompt": "Quel principe de contrôle sépare tenue de la comptabilité et signature bancaire ?",
+    "answer": "La séparation des fonctions : la personne qui tient les comptes ne doit pas également disposer de la signature bancaire.",
+    "explanation": "La séparation limite la possibilité qu’une même personne réalise une opération et l’enregistre sans contrôle indépendant."
+  },
+  {
+    "questionId": "q092",
+    "prompt": "Comment représenter la Junior pour un contrat conclu avec son propre président ?",
+    "answer": "Faire intervenir une autre personne habilitée à représenter l’association, selon les règles de remplacement applicables.",
+    "explanation": "La signature des deux côtés poserait un problème de contrat conclu avec soi-même. Vérifier le remplacement statutaire ou une délégation antérieure valable."
+  },
+  {
+    "questionId": "q093",
+    "prompt": "Quelle exigence de traçabilité encadre la sélection d’un dirigeant comme intervenant ?",
+    "answer": "Conserver une évaluation des candidats fondée sur les critères annoncés à l’avance.",
+    "explanation": "Documenter une procédure ouverte et des critères appliqués à tous aide à démontrer que la sélection est régulière."
+  },
+  {
+    "questionId": "q094",
+    "prompt": "Le secrétariat général est-il obligatoire dans toutes les associations par la seule loi de 1901 ?",
+    "answer": "Non ; Kiwi distingue l’exigence de la CNJE de l’obligation légale générale.",
+    "explanation": "La fiche présente le secrétariat général comme un poste exigé dans le cadre du Mouvement, même sans obligation légale générale."
+  },
+  {
+    "questionId": "q095",
+    "prompt": "Une démission conforme à la procédure doit-elle être approuvée par le CA ?",
+    "answer": "Non.",
+    "explanation": "Les textes peuvent prévoir une procédure de notification, mais une décision d’autorisation de rester ou partir n’est pas nécessaire."
+  },
+  {
+    "questionId": "q096",
+    "prompt": "Quel lien existe entre démission et cotisation déjà due ?",
+    "answer": "La cotisation déjà due peut rester réclamable, mais elle n’empêche pas le membre de démissionner.",
+    "explanation": "Le droit de quitter l’association et le paiement d’une cotisation déjà due sont deux questions distinctes."
+  },
+  {
+    "questionId": "q097",
+    "prompt": "Quel réflexe adopter avant une exclusion disciplinaire ?",
+    "answer": "Vérifier la procédure applicable et permettre au membre de présenter sa défense.",
+    "explanation": "Une sanction exige le respect des règles de compétence et de procédure, dont la possibilité de se défendre."
+  },
+  {
+    "questionId": "q098",
+    "prompt": "Qui peut décider d’une sanction ?",
+    "answer": "L’organe compétent selon les statuts ou le règlement intérieur.",
+    "explanation": "Identifier la compétence avant de lancer la procédure évite un vote par un organe non habilité."
+  },
+  {
+    "questionId": "q099",
+    "prompt": "Que signifie RGPD ?",
+    "answer": "Règlement général sur la protection des données.",
+    "explanation": "Le RGPD est le règlement européen relatif à la protection des données personnelles."
+  },
+  {
+    "questionId": "q100",
+    "prompt": "Qu’est-ce qu’une donnée personnelle ?",
+    "answer": "Une information permettant d’identifier une personne directement ou indirectement, seule ou par recoupement.",
+    "explanation": "La possibilité d’identifier une personne ne dépend pas du format du fichier ni de la présence de son nom."
+  },
+  {
+    "questionId": "q101",
+    "prompt": "Quel principe limite un formulaire aux informations nécessaires à son objectif ?",
+    "answer": "La minimisation des données.",
+    "explanation": "Il faut relier chaque information demandée à un besoin réel du traitement, plutôt que collecter au cas où."
+  },
+  {
+    "questionId": "q102",
+    "prompt": "Que permet le droit de rectification ?",
+    "answer": "Corriger des données personnelles inexactes ou compléter des données incomplètes.",
+    "explanation": "La rectification permet de corriger des données personnelles inexactes ou de compléter des données incomplètes."
+  },
+  {
+    "questionId": "q103",
+    "prompt": "Que permet le droit d’accès aux données personnelles ?",
+    "answer": "Obtenir confirmation du traitement et accéder aux données personnelles concernées.",
+    "explanation": "Le droit d’accès permet notamment de demander confirmation d’un traitement et d’obtenir les données concernées."
+  },
+  {
+    "questionId": "q104",
+    "prompt": "L’effacement des données personnelles est-il automatique à chaque demande ?",
+    "answer": "Non, il faut vérifier les conditions et les motifs applicables.",
+    "explanation": "L’effacement est un droit encadré. Une obligation de conservation peut, selon les données et le cas, justifier de les conserver."
+  },
+  {
+    "questionId": "q105",
+    "prompt": "Quelles caractéristiques doit présenter le choix exprimant un consentement ?",
+    "answer": "Un choix actif et univoque ; une case précochée ne prouve pas ce consentement.",
+    "explanation": "Lorsque le consentement est la base retenue, une case précochée ne permet pas d’établir un choix actif."
+  },
+  {
+    "questionId": "q106",
+    "prompt": "Quel outil centralise notamment les finalités, données et durées des traitements récurrents ?",
+    "answer": "Le registre des activités de traitement.",
+    "explanation": "Le registre documente les traitements soumis à cette obligation et aide à retrouver leurs caractéristiques et les mesures prévues."
+  },
+  {
+    "questionId": "q107",
+    "prompt": "Quelle information donner aux personnes lors de la collecte ?",
+    "answer": "La finalité, la base légale, les conditions de conservation et leurs droits.",
+    "explanation": "L’information doit permettre de comprendre ce qui sera fait des données et dans quelles conditions, ainsi que d’exercer ses droits."
+  },
+  {
+    "questionId": "q108",
+    "prompt": "Quel principe doit guider les droits d’accès aux données personnelles ?",
+    "answer": "Limiter les accès aux seules personnes qui en ont besoin pour la finalité du traitement.",
+    "explanation": "La sécurité des données inclut la limitation des accès au besoin effectif et leur révision au fil des passations."
+  },
+  {
+    "questionId": "q109",
+    "prompt": "Selon le tableau Kiwi, combien de temps conserver les procès-verbaux d’AG ?",
+    "answer": "À vie.",
+    "explanation": "Les PV d’assemblée retracent les décisions importantes de l’association et permettent d’en prouver la validité."
+  },
+  {
+    "questionId": "q110",
+    "prompt": "Selon Kiwi, quelle durée retenir pour un compte rendu de CA en tant que document associatif ?",
+    "answer": "Cinq ans.",
+    "explanation": "La fiche distingue cinq ans pour les comptes rendus de CA de la conservation à vie des procès-verbaux d’AG."
+  },
+  {
+    "questionId": "q111",
+    "prompt": "Quelle durée indique Kiwi pour les notes de frais qui servent de pièces justificatives comptables ?",
+    "answer": "Dix ans.",
+    "explanation": "La fonction de pièce justificative comptable impose une conservation qui se poursuit après le remboursement."
+  },
+  {
+    "questionId": "q112",
+    "prompt": "Quelles pièces permettent de reconstituer le déroulé d’une étude en plus des documents contractuels ?",
+    "answer": "Les livrables remis et les échanges utiles avec le client et les intervenants.",
+    "explanation": "Le dossier d’étude regroupe aussi les échanges et les livrables, qui documentent ce qui a été décidé puis remis."
+  },
+  {
+    "questionId": "q113",
+    "prompt": "Sous quel format conserver en priorité un déclaratif reçu électroniquement ?",
+    "answer": "Son fichier numérique d’origine.",
+    "explanation": "Le format original conserve les caractéristiques du document ; le convertir ne remplace pas automatiquement l’original."
+  },
+  {
+    "questionId": "q114",
+    "prompt": "Un PDF de comptabilité tient-il lieu de fichier FEC de clôture ?",
+    "answer": "Non, il faut conserver le fichier FEC correspondant.",
+    "explanation": "Un PDF de lecture n’est pas le fichier structuré des écritures comptables requis pour cet usage."
+  },
+  {
+    "questionId": "q115",
+    "prompt": "Pourquoi rédiger la méthodologie par phases ?",
+    "answer": "Pour relier les étapes de réalisation au calendrier et au budget.",
+    "explanation": "Le découpage doit permettre au client de retrouver les mêmes étapes dans la méthodologie, le planning et le budget."
+  },
+  {
+    "questionId": "q116",
+    "prompt": "Que doit préciser l’échéancier par phase ?",
+    "answer": "Ses dates de début et de fin.",
+    "explanation": "Le planning traduit la méthodologie en engagements temporels vérifiables phase par phase."
+  },
+  {
+    "questionId": "q117",
+    "prompt": "Que préciser au budget de chaque phase d’étude en JEH ?",
+    "answer": "Le nombre de JEH, leur tarif unitaire et le montant de la phase.",
+    "explanation": "La ventilation rend le chiffrage lisible et facilite les contrôles de cohérence avec les autres documents."
+  },
+  {
+    "questionId": "q118",
+    "prompt": "Où définir les conditions de garantie, de confidentialité et de paiement dans la convention ?",
+    "answer": "Dans les conditions générales applicables à l’étude.",
+    "explanation": "Les conditions générales encadrent la relation avec le client ; elles complètent les éléments spécifiques du cahier des charges."
+  },
+  {
+    "questionId": "q119",
+    "prompt": "Quel contenu aide le mieux à prévenir un désaccord sur ce que la Junior doit livrer ?",
+    "answer": "Un cahier des charges décrivant précisément le livrable attendu.",
+    "explanation": "Une description précise du rendu donne aux parties une référence commune lors de la mise en œuvre et de la recette."
+  },
+  {
+    "questionId": "q120",
+    "prompt": "Où placer la méthodologie et le budget d’une prestation précise sous convention-cadre ?",
+    "answer": "Dans le bon de commande correspondant.",
+    "explanation": "Le bon de commande détaille la prestation, tandis que la convention-cadre fixe les règles communes."
+  },
+  {
+    "questionId": "q122",
+    "prompt": "Des commandes distinctes peuvent-elles être réalisées en parallèle sous une même convention-cadre ?",
+    "answer": "Oui, si chacun porte sur sa propre prestation et suit son cycle.",
+    "explanation": "La convention-cadre peut soutenir plusieurs commandes simultanées sans fusionner leur suivi."
+  },
+  {
+    "questionId": "q123",
+    "prompt": "À quel niveau vérifier la cohérence des JEH sous une convention-cadre ?",
+    "answer": "Pour chaque bon de commande.",
+    "explanation": "Le contrôle s’apprécie par commande, entre les JEH prévus, facturés et rétribués."
+  },
+  {
+    "questionId": "q124",
+    "prompt": "Quel est l’effet de l’échéance de la convention-cadre sur un BC valablement signé avant cette échéance ?",
+    "answer": "Les CGE prévoient la poursuite du BC valide jusqu’à son terme ; cela n’autorise pas à signer de nouveaux BC hors délai.",
+    "explanation": "Exécuter un bon valablement signé n’est pas la même chose que signer une nouvelle commande hors délai."
+  },
+  {
+    "questionId": "q125",
+    "prompt": "Quelles références inscrire sur le procès-verbal final d’une commande ?",
+    "answer": "La convention-cadre et le bon de commande concerné.",
+    "explanation": "La double référence rattache clairement la recette à l’engagement général et à la prestation effectivement livrée."
+  },
+  {
+    "questionId": "q126",
+    "prompt": "À quoi sert le récapitulatif de mission ?",
+    "answer": "À formaliser la mission confiée à l’étudiant et sa rétribution convenue.",
+    "explanation": "Le RM encadre le lien entre la Junior et l’intervenant. Il se distingue des documents entre la Junior et son client."
+  },
+  {
+    "questionId": "q127",
+    "prompt": "Le RM peut-il être émis avant le document d’étude client ?",
+    "answer": "Non, au plus tôt le jour de l’émission de la CE ou du BC.",
+    "explanation": "Le RM doit pouvoir être rattaché à une étude identifiée et l’étudiant doit avoir transmis les pièces d’adhésion nécessaires."
+  },
+  {
+    "questionId": "q128",
+    "prompt": "Quelle condition de statut doit être satisfaite pendant toute la durée du RM ?",
+    "answer": "L’intervenant doit conserver le statut étudiant requis ; la fin du RM ne doit pas dépasser la fin de ce statut.",
+    "explanation": "L’ancien statut ne suffit pas : la condition étudiante doit être satisfaite sur toute la durée du RM."
+  },
+  {
+    "questionId": "q129",
+    "prompt": "Le nombre de JEH attribué dans un RM peut-il être fractionnaire ?",
+    "answer": "Non, le nombre de JEH doit être entier.",
+    "explanation": "Le JEH est indivisible dans le RM. La répartition doit être pensée dès la budgétisation."
+  },
+  {
+    "questionId": "q130",
+    "prompt": "Comment formaliser une modification de mission, de délai ou de rétribution d’un RM ?",
+    "answer": "Un avenant au RM.",
+    "explanation": "La modification de la mission, des délais ou de la rétribution doit être documentée dans le cadre contractuel de l’intervenant."
+  },
+  {
+    "questionId": "q131",
+    "prompt": "À quoi sert d’abord le PVRF ?",
+    "answer": "À formaliser la remise et la validation des livrables finaux.",
+    "explanation": "La recette atteste ce qui a été remis et validé. Le règlement se prouve par les mouvements de trésorerie."
+  },
+  {
+    "questionId": "q132",
+    "prompt": "Quelle chronologie respecter entre remise d’un livrable numérique et signature du PVRF ?",
+    "answer": "Après avoir mis le livrable à disposition et recueilli sa validation.",
+    "explanation": "Le client doit avoir pu prendre connaissance de ce qu’il valide ; la signature ne doit pas précéder artificiellement la remise."
+  },
+  {
+    "questionId": "q133",
+    "prompt": "Que doit préciser le PVRF au sujet des rendus remis ?",
+    "answer": "Une description exhaustive des livrables.",
+    "explanation": "Décrire précisément les livrables permet d’établir ce qui a été effectivement remis lors de la recette."
+  },
+  {
+    "questionId": "q134",
+    "prompt": "La période de garantie correspond à quel délai ?",
+    "answer": "Au délai pour signaler une insatisfaction entrant dans le cahier des charges.",
+    "explanation": "Il faut distinguer le signalement dans le délai de garantie de la durée nécessaire pour traiter les correctifs."
+  },
+  {
+    "questionId": "q135",
+    "prompt": "Quelle différence entre garantie et nouvelle demande hors périmètre ?",
+    "answer": "La garantie vise la conformité aux engagements déjà pris ; une fonctionnalité hors cahier des charges nécessite un nouveau cadrage.",
+    "explanation": "La garantie vise la conformité aux engagements déjà pris. Un besoin nouveau mérite son propre cadrage."
+  },
+  {
+    "questionId": "q136",
+    "prompt": "Avec qui le sous-traitant signe-t-il son contrat de sous-traitance ?",
+    "answer": "Avec la Junior commanditaire.",
+    "explanation": "Deux relations contractuelles coexistent. La Junior commande une prestation au sous-traitant et demeure liée à son propre client."
+  },
+  {
+    "questionId": "q137",
+    "prompt": "La Junior peut-elle sous-traiter toute l’étude et seulement coordonner les échanges ?",
+    "answer": "Non ; elle doit réaliser elle-même une partie ayant un caractère pédagogique.",
+    "explanation": "L’étude ne peut pas être entièrement sous-traitée. Le travail restant doit remplir la vocation pédagogique de la Junior commanditaire."
+  },
+  {
+    "questionId": "q138",
+    "prompt": "Qui reste responsable du travail sous-traité vis-à-vis du client final ?",
+    "answer": "La Junior commanditaire.",
+    "explanation": "La Junior demeure le cocontractant du client final et doit répondre de la qualité de la prestation sous-traitée."
+  },
+  {
+    "questionId": "q139",
+    "prompt": "Comment présenter au client final le coût des phases sous-traitées ?",
+    "answer": "En frais, sans marge sur la sous-traitance.",
+    "explanation": "Le traitement côté client final distingue les JEH propres de la Junior et les frais correspondant à la sous-traitance."
+  },
+  {
+    "questionId": "q140",
+    "prompt": "Comment formaliser une sous-traitance décidée en cours d’étude ?",
+    "answer": "Un avenant identifiant les phases et le sous-traitant.",
+    "explanation": "Le client doit être informé dans le cadre contractuel adapté. Un document interne ne remplace pas l’avenant client."
+  },
+  {
+    "questionId": "q141",
+    "prompt": "Le règlement du sous-traitant peut-il être conditionné au paiement du client final ?",
+    "answer": "Non ; son paiement suit les engagements de la Junior envers lui.",
+    "explanation": "Ne pas transposer les conditions habituelles de rétribution des intervenants au paiement d’un prestataire sous-traitant."
+  },
+  {
+    "questionId": "q142",
+    "prompt": "Quand les critères de sélection doivent-ils être annoncés aux candidats ?",
+    "answer": "Au plus tard au moment de leur candidature.",
+    "explanation": "Les critères sont définis à l’avance. Les candidats doivent savoir selon quels critères ils seront évalués."
+  },
+  {
+    "questionId": "q143",
+    "prompt": "Quel est le rôle de la sélection par étude par rapport au pool d’intervenants ?",
+    "answer": "À sélectionner, dans le vivier, les profils qui répondent aux besoins propres de cette étude.",
+    "explanation": "Le pool constitue une première réserve. La sélection par étude vérifie l’adéquation aux critères propres à la mission."
+  },
+  {
+    "questionId": "q144",
+    "prompt": "Un entretien est-il toujours indispensable pour sélectionner un intervenant ?",
+    "answer": "Non, si d’autres éléments fiables permettent d’évaluer les critères définis.",
+    "explanation": "L’essentiel est de pouvoir évaluer et tracer les critères de façon fiable ; la méthode peut varier."
+  },
+  {
+    "questionId": "q145",
+    "prompt": "Qu’est-ce qui rend utile une grille de sélection ?",
+    "answer": "Des critères définis et des éléments concrets justifiant les évaluations.",
+    "explanation": "Justifier les notes par des éléments observables facilite le contrôle de l’objectivité et la passation."
+  },
+  {
+    "questionId": "q291",
+    "prompt": "Que signifie le principe d’intangibilité du bilan ?",
+    "answer": "Le bilan d’ouverture doit reprendre le bilan de clôture de l’exercice précédent.",
+    "explanation": "Le bilan d’ouverture doit reprendre le bilan de clôture précédent, ce qui se traduit par les écritures d’à-nouveaux."
+  },
+  {
+    "questionId": "q292",
+    "prompt": "Pourquoi conserver des méthodes de comptabilisation cohérentes d’un exercice à l’autre ?",
+    "answer": "Pour rendre les comptes comparables.",
+    "explanation": "La permanence des méthodes facilite la comparaison des exercices ; changer arbitrairement les méthodes la fausserait."
+  },
+  {
+    "questionId": "q293",
+    "prompt": "Quel principe conduit à partir du coût d’acquisition d’un bien plutôt que de sa courante valeur de revente ?",
+    "answer": "Le coût historique.",
+    "explanation": "Le coût historique utilise la valeur d’acquisition ou de production comme point de départ, sans confondre évaluation initiale et traitements ultérieurs."
+  },
+  {
+    "questionId": "q294",
+    "prompt": "Qu’attend-on d’un enregistrement au titre du principe de bonne information ?",
+    "answer": "Une description claire et loyale de l’opération.",
+    "explanation": "L’information comptable doit permettre de comprendre et de contrôler les opérations réellement effectuées."
+  },
+  {
+    "questionId": "q295",
+    "prompt": "Quel document donne le détail des mouvements d’un compte précis ?",
+    "answer": "Le grand livre.",
+    "explanation": "Le grand livre détaille les lignes, là où la balance n’affiche que les cumuls et soldes par compte."
+  },
+  {
+    "questionId": "q296",
+    "prompt": "Que présente la balance générale pour chaque compte ?",
+    "answer": "Des cumuls de débit et de crédit et un solde.",
+    "explanation": "La balance agrège les mouvements par compte. Pour les écritures qui les composent, ouvrir le grand livre."
+  },
+  {
+    "questionId": "q297",
+    "prompt": "Les écritures d’achat sont regroupées dans quel type de document ?",
+    "answer": "Un journal des achats.",
+    "explanation": "Un journal regroupe des écritures de même nature, ici les opérations d’achat."
+  },
+  {
+    "questionId": "q298",
+    "prompt": "Quelle différence sépare le bilan du compte de résultat ?",
+    "answer": "Le bilan décrit une situation à une date ; le compte de résultat décrit charges et produits sur une période.",
+    "explanation": "Cette distinction empêche notamment de confondre résultat de l’exercice et trésorerie disponible."
+  },
+  {
+    "questionId": "q299",
+    "prompt": "Comment définit-on le résultat net et un déficit ?",
+    "answer": "Le résultat net est la différence entre les produits et l’ensemble des charges. Il est déficitaire lorsque les charges dépassent les produits.",
+    "explanation": "Le résultat est égal aux produits moins l’ensemble des charges. Ne pas déduire une deuxième fois un impôt déjà inclus dans les charges."
+  },
+  {
+    "questionId": "q300",
+    "prompt": "Que rapproche d’abord un lettrage ?",
+    "answer": "Une facture et ses règlements sur un même compte de tiers.",
+    "explanation": "L’objet est de relier des écritures qui se compensent et correspondent à une même dette ou créance."
+  },
+  {
+    "questionId": "q301",
+    "prompt": "Le lettrage peut-il relier plusieurs règlements à une même facture ?",
+    "answer": "Oui, en vérifiant que les écritures correspondent réellement à la même dette ou créance.",
+    "explanation": "Le lettrage peut relier plusieurs paiements à une seule facture, en vérifiant la correspondance des écritures."
+  },
+  {
+    "questionId": "q302",
+    "prompt": "Si le lettrage est réalisé chaque mois, pourquoi le faire après le rapprochement bancaire ?",
+    "answer": "Pour corriger les anomalies avant d’associer des écritures.",
+    "explanation": "Le rapprochement peut faire ressortir des erreurs. Les corriger d’abord évite de lier de mauvaises écritures."
+  },
+  {
+    "questionId": "q303",
+    "prompt": "Que faire avant de faire confiance à un lettrage automatique ?",
+    "answer": "Contrôler que les pièces associées correspondent effectivement à la même opération.",
+    "explanation": "Des montants identiques ne suffisent pas à établir la correspondance entre un règlement et une facture."
+  },
+  {
+    "questionId": "q304",
+    "prompt": "Quel document classe les créances non soldées par compte de tiers et par échéance ?",
+    "answer": "La balance âgée.",
+    "explanation": "La balance âgée permet de voir les créances restant ouvertes et leur ancienneté ou échéance."
+  },
+  {
+    "questionId": "q305",
+    "prompt": "Quelles informations rendent le tableau de relance utilisable après une passation ?",
+    "answer": "Montant, échéance, relances déjà effectuées et réponses du débiteur.",
+    "explanation": "Le prochain mandat doit pouvoir reprendre le dossier et prouver les démarches déjà effectuées."
+  },
+  {
+    "questionId": "q306",
+    "prompt": "Pourquoi conserver l’accusé de réception d’un courrier recommandé de relance ?",
+    "answer": "Il sert de preuve de la démarche effectuée.",
+    "explanation": "L’accusé doit être conservé avec le courrier et le reste du dossier de suivi."
+  },
+  {
+    "questionId": "q307",
+    "prompt": "Que transmettre à l’expert-comptable lors de la clôture si des créances sont incertaines ?",
+    "answer": "Leur état et les documents prouvant les démarches de recouvrement.",
+    "explanation": "L’état des créances et les preuves aident l’expert-comptable à apprécier leur traitement de clôture."
+  },
+  {
+    "questionId": "q308",
+    "prompt": "Pourquoi un ticket de carte bancaire seul ne suffit-il pas à justifier un remboursement ?",
+    "answer": "Il prouve une transaction, mais ne décrit pas suffisamment l’achat ou la prestation.",
+    "explanation": "Le ticket bancaire atteste une transaction, mais ne remplace pas un justificatif précisant la dépense."
+  },
+  {
+    "questionId": "q309",
+    "prompt": "Quel intérêt doit justifier une dépense remboursée ?",
+    "answer": "L’intérêt de la structure, avec un motif et des justificatifs.",
+    "explanation": "La note de frais documente un remboursement dû en lien avec l’activité, pas un avantage personnel sans motif associatif."
+  },
+  {
+    "questionId": "q310",
+    "prompt": "Un remboursement de note de frais garantit-il que la TVA soit récupérable ?",
+    "answer": "Non, la déductibilité dépend de la dépense et des justificatifs.",
+    "explanation": "L’admissibilité du remboursement et la déductibilité de la taxe sont deux décisions différentes."
+  },
+  {
+    "questionId": "q311",
+    "prompt": "Au nom de qui établir la facture justifiant des frais d’entreprise avancés par un membre ?",
+    "answer": "Au nom de la Junior, pour les frais relevant de ses dépenses d’entreprise.",
+    "explanation": "Les frais d’entreprise se distinguent des frais professionnels nominatifs ; la nature de la dépense détermine les justificatifs applicables."
+  },
+  {
+    "questionId": "q312",
+    "prompt": "Quel critère distingue une subvention sans contrepartie du prix d’une prestation ?",
+    "answer": "L’absence de service rendu au financeur et de lien direct avec le prix d’une prestation.",
+    "explanation": "Le nom « subvention » ne décide pas à lui seul du régime ; il faut examiner la contrepartie et l’existence éventuelle d’un lien au prix."
+  },
+  {
+    "questionId": "q313",
+    "prompt": "Pourquoi examiner la contrepartie d’un financement avant son traitement TVA ?",
+    "answer": "Un versement rémunérant une prestation identifiable relève de son régime fiscal ; l’appellation « subvention » ne suffit pas à l’exclure de la TVA.",
+    "explanation": "Le versement rémunère ici une prestation identifiable. L’étiquette « subvention » ne suffit pas à l’exclure du champ de la TVA."
+  },
+  {
+    "questionId": "q314",
+    "prompt": "Quel taux de TVA appliquer aux frais ordinaires refacturés comme accessoires d’une prestation française au taux normal ?",
+    "answer": "Le taux normal de 20 %.",
+    "explanation": "Dans ce cas courant, les frais refacturés suivent la fiscalité de la prestation ; de véritables débours obéissent à des conditions distinctes."
+  },
+  {
+    "questionId": "q315",
+    "prompt": "L’acompte est-il obligatoire pour chaque étude ?",
+    "answer": "Non, il dépend des conditions convenues et du besoin de sécuriser la trésorerie.",
+    "explanation": "Un acompte est une avance à définir avec le client, pas une pièce imposée chaque fois qu’une étude commence."
+  },
+  {
+    "questionId": "q316",
+    "prompt": "Une facture d’acompte valide-t-elle à elle seule des JEH rétribuables ?",
+    "answer": "Non, il s’agit d’une avance, sans JEH validés par cette seule facture.",
+    "explanation": "L’encaissement de l’avance ne démontre pas qu’une phase a été réalisée et reçue. Les conditions de rétribution restent à vérifier."
+  },
+  {
+    "questionId": "q317",
+    "prompt": "Comment tenir compte d’un acompte non encore imputé lors de la facturation du solde ?",
+    "answer": "Le déduire du solde selon les modalités convenues, s’il n’a pas déjà été imputé aux factures intermédiaires.",
+    "explanation": "Sous réserve de la convention, le solde tient compte de l’acompte non encore imputé."
+  },
+  {
+    "questionId": "q318",
+    "prompt": "Comment corriger une facture émise en conservant sa traçabilité ?",
+    "answer": "Un avoir ou une facture d’annulation selon le cas, avec une trace de la correction.",
+    "explanation": "On ne fait pas disparaître la facture initiale : la correction doit préserver la traçabilité de la facturation."
+  },
+  {
+    "questionId": "q319",
+    "prompt": "Comment numérote-t-on les factures dans une même série ?",
+    "answer": "Avec une séquence unique, chronologique et continue.",
+    "explanation": "La numérotation permet d’identifier chaque facture et de suivre l’intégralité de la série."
+  },
+  {
+    "questionId": "q320",
+    "prompt": "Quel degré de précision est attendu dans la désignation des prestations facturées ?",
+    "answer": "Une désignation suffisante pour identifier la prestation et la rapprocher du contrat.",
+    "explanation": "Le descriptif doit permettre de comprendre ce qui est facturé et de le rapprocher du contrat."
+  },
+  {
+    "questionId": "q321",
+    "prompt": "Pourquoi comparer le régime applicable avant de reprendre un modèle de facture d’un autre client ?",
+    "answer": "Les obligations peuvent différer selon le pays et la nature du client.",
+    "explanation": "Un modèle n’est qu’un point de départ. Vérifier les mentions et le traitement qui correspondent à l’opération."
+  },
+  {
+    "questionId": "q322",
+    "prompt": "À quel organisme la Junior déclare-t-elle le BRC ?",
+    "answer": "À l’Urssaf.",
+    "explanation": "Le BRC est un déclaratif social de cotisations, distinct d’une déclaration fiscale de TVA."
+  },
+  {
+    "questionId": "q323",
+    "prompt": "Quelle déclaration BRC effectuer en l’absence de BV ou d’autre somme sociale à déclarer dans une période soumise au BRC mensuel ?",
+    "answer": "Effectuer une déclaration à néant.",
+    "explanation": "Dans la situation décrite, l’absence de données à reporter ne dispense pas du BRC à néant."
+  },
+  {
+    "questionId": "q324",
+    "prompt": "Quel dispositif de contrôle Kiwi recommande-t-il avant l’envoi d’un BRC ?",
+    "answer": "Comparer le suivi et la comptabilité, avec deux acteurs distincts.",
+    "explanation": "Le double contrôle confronte des sources différentes et réduit le risque d’une erreur passée inaperçue."
+  },
+  {
+    "questionId": "q325",
+    "prompt": "Que signifie l’acronyme TR dans les déclaratifs sociaux de la Junior ?",
+    "answer": "Tableau récapitulatif.",
+    "explanation": "Le Tableau récapitulatif sert à examiner et régulariser les cotisations de l’année civile lorsqu’une correction est nécessaire."
+  },
+  {
+    "questionId": "q326",
+    "prompt": "Le TR doit-il être transmis systématiquement en l’absence d’erreur de BRC à corriger ?",
+    "answer": "Non, la fiche Kiwi ne prévoit plus de déclaration systématique dans ce cas.",
+    "explanation": "La mise à jour de la procédure retire le caractère systématique du TR. Il faut le distinguer du BRC périodique."
+  },
+  {
+    "questionId": "q327",
+    "prompt": "Les seuls écarts d’arrondi des BRC justifient-ils un TR ?",
+    "answer": "Non, les seuls écarts d’arrondi ne justifient pas ce déclaratif.",
+    "explanation": "Kiwi distingue la correction d’erreurs de BRC des simples écarts liés aux arrondis."
+  },
+  {
+    "questionId": "q328",
+    "prompt": "Que signifie RCI dans les ressources de la Junior ?",
+    "answer": "Report Carrière Intervenants.",
+    "explanation": "Le RCI est le déclaratif annuel lié à la carrière des intervenants ; il est présenté dans Kiwi sous son nom actuel et son ancien nom DADS."
+  },
+  {
+    "questionId": "q329",
+    "prompt": "Pourquoi restreindre fortement l’accès au RCI ?",
+    "answer": "Il contient notamment des numéros de sécurité sociale et des informations sur les étudiants.",
+    "explanation": "Ces données personnelles nécessitent des accès limités et un archivage sécurisé."
+  },
+  {
+    "questionId": "q330",
+    "prompt": "Comment actualiser la procédure d’une campagne RCI ?",
+    "answer": "Vérifier le calendrier et le canal de transmission annoncés pour le millésime concerné, sans recopier automatiquement un ancien tutoriel.",
+    "explanation": "Le tutoriel daté n’établit pas la procédure de l’année suivante. Cette déclaration comporte des données qui exigent un canal adapté."
+  },
+  {
+    "questionId": "q331",
+    "prompt": "Quel montant comparer au seuil DAS2 pour un intervenant étudiant ?",
+    "answer": "Le total net versé à cette personne sur l’année civile déclarée.",
+    "explanation": "Le seuil s’apprécie par bénéficiaire et annuellement ; en cas de plusieurs BV, additionner les rétributions nettes perçues."
+  },
+  {
+    "questionId": "q332",
+    "prompt": "Quel montant comparer au seuil DAS2 pour les honoraires d’un expert-comptable extérieur ?",
+    "answer": "Le cumul d’honoraires TTC versés à ce bénéficiaire dans l’année.",
+    "explanation": "Pour les honoraires extérieurs, la fiche précise une appréciation du seuil sur le montant TTC attribué au bénéficiaire."
+  },
+  {
+    "questionId": "q333",
+    "prompt": "Une gratification de stage constitue-t-elle un honoraire à déclarer en DAS2 ?",
+    "answer": "Non, la gratification de stage n’est pas un honoraire.",
+    "explanation": "La DAS2 traite des honoraires et rétributions visés ; ne pas requalifier automatiquement une gratification de stage en honoraire."
+  },
+  {
+    "questionId": "formation-mouvement-01",
+    "prompt": "Quel est le principe pédagogique du modèle Junior-Entreprise présenté dans la formation ?",
+    "answer": "Une étude mobilisant les enseignements des étudiants pour répondre à un besoin concret.",
+    "explanation": "Le support relie les projets concrets à l’enseignement supérieur. Kiwi précise le lien avec des enseignements suivis et évalués et la valeur pédagogique attendue."
+  },
+  {
+    "questionId": "formation-mouvement-02",
+    "prompt": "Comment la formation Mouvement décrit-elle la gestion de la Junior ?",
+    "answer": "Une association administrée et gérée par des bénévoles.",
+    "explanation": "Le support présente une structure associative animée par des bénévoles. Cette organisation permet l’engagement des étudiants dans sa gestion."
+  },
+  {
+    "questionId": "formation-mouvement-03",
+    "prompt": "Quel rôle de la CNJE est mis en avant dans la formation Mouvement ?",
+    "answer": "Accompagner les structures et favoriser leurs échanges.",
+    "explanation": "Le support cite le conseil, l’accompagnement, la défense des marques et les échanges entre structures parmi les missions de la CNJE."
+  },
+  {
+    "questionId": "formation-mouvement-04",
+    "prompt": "Quel bénéfice d’un regroupement régional est illustré dans le support Mouvement ?",
+    "answer": "Partager des formations et des bonnes pratiques entre structures.",
+    "explanation": "Les rencontres régionales sont présentées comme des occasions de formation et d’échanges. Aucun nombre historique de structures n’est nécessaire pour comprendre cet intérêt."
+  },
+  {
+    "questionId": "formation-mouvement-05",
+    "prompt": "Quels critères vérifier avant d’accepter une prestation figurant dans l’offre de JLE ?",
+    "answer": "Le lien avec les enseignements évalués suivis par l’intervenant et l’absence de domaine interdit.",
+    "explanation": "Une liste commerciale de compétences ne valide pas à elle seule la déontologie. Le lien pédagogique et les restrictions sur les domaines restent à vérifier pour la mission."
+  },
+  {
+    "questionId": "formation-mouvement-06",
+    "prompt": "Quel objectif professionnel de la Junia Business Week est décrit dans le support ?",
+    "answer": "Concentrer un effort de prospection pour développer les contacts commerciaux.",
+    "explanation": "La JBW est présentée comme une semaine de prospection intense organisée en groupes. Elle vise le développement commercial, sans remplacer le cadrage des études."
+  },
+  {
+    "questionId": "formation-mouvement-07",
+    "prompt": "Dans la formation Mouvement, à quoi servent les entretiens de suivi des membres ?",
+    "answer": "Comprendre leur engagement, leurs difficultés et leurs besoins d’accompagnement.",
+    "explanation": "Le suivi RH présenté associe entretiens, retours sur la motivation et actions collectives. L’objectif est l’accompagnement de l’équipe."
+  },
+  {
+    "questionId": "formation-mouvement-08",
+    "prompt": "À quoi sert la cohésion interne selon la formation Mouvement ?",
+    "answer": "À faciliter les échanges, les liens entre membres et le fonctionnement collectif.",
+    "explanation": "Les actions de team building font partie des leviers cités pour créer du lien et faire vivre l’équipe, en complément du suivi individuel."
+  },
+  {
+    "questionId": "formation-mouvement-09",
+    "prompt": "Quelle finalité de l’audit est mise en avant à la fin de la formation Mouvement ?",
+    "answer": "Analyser l’activité passée et conseiller la Junior pour améliorer ses processus.",
+    "explanation": "Le support décrit une analyse de l’activité et un accompagnement pour pérenniser les processus. Les anciennes listes de sanctions ne sont pas reprises ici comme référentiel actuel."
+  },
+  {
+    "questionId": "formation-mouvement-10",
+    "prompt": "Pour préparer l’analyse de son mandat, quelle démarche découle de la formation Mouvement ?",
+    "answer": "Conserver des traces de l’activité et expliquer les améliorations apportées.",
+    "explanation": "Analyser un mandat demande des éléments observables : activité, fonctionnement et actions correctives. Une intention seule ne démontre pas une amélioration réalisée."
+  },
+  {
+    "questionId": "formation-poles-01",
+    "prompt": "Quel rôle l’ActiCo joue-t-il dans la relation commerciale et le suivi d’étude ?",
+    "answer": "Créer le contact commercial puis accompagner le déroulement de l’étude.",
+    "explanation": "La formation décrit la prospection, la relation client et intervenant et le suivi de l’étude parmi les missions ActiCo. Le pouvoir juridique de signature reste une question distincte."
+  },
+  {
+    "questionId": "formation-poles-02",
+    "prompt": "Quel équilibre commercial le support Présentation des pôles recommande-t-il ?",
+    "answer": "Développer la prospection tout en fidélisant les clients existants.",
+    "explanation": "Le développement commercial présenté associe une stratégie, des moyens et un équilibre entre conquête et fidélisation de la clientèle."
+  },
+  {
+    "questionId": "formation-poles-03",
+    "prompt": "Avant de définir une action commerciale, quels éléments du schéma de la formation faut-il rapprocher ?",
+    "answer": "L’offre, la demande, les concurrents et l’environnement.",
+    "explanation": "Le schéma invite à analyser le marché et les parties prenantes pour construire une action commerciale adaptée, plutôt qu’un choix fondé sur un indicateur isolé."
+  },
+  {
+    "questionId": "formation-poles-04",
+    "prompt": "Quel est l’objectif de la qualification du besoin avant la proposition commerciale ?",
+    "answer": "Clarifier le projet et formaliser les informations utiles avant de construire la proposition.",
+    "explanation": "Le parcours décrit une clarification du besoin et une mise à l’écrit du projet. La proposition vient s’appuyer sur cette prise de besoin."
+  },
+  {
+    "questionId": "formation-poles-05",
+    "prompt": "Quelle action de fin de projet la formation Présentation des pôles met-elle en avant ?",
+    "answer": "Vérifier la satisfaction et maintenir une relation avec le client.",
+    "explanation": "Le support prévoit une étape de satisfaction et de fidélisation après la réalisation. L’objectif est de conserver une relation utile au-delà du livrable."
+  },
+  {
+    "questionId": "formation-poles-06",
+    "prompt": "À quoi sert l’analyse des processus et des KPI par le pôle Qualité dans cette formation ?",
+    "answer": "Identifier des améliorations du fonctionnement et du service rendu.",
+    "explanation": "La formation relie les indicateurs à l’amélioration continue et à une vision globale de la structure, au service des autres pôles."
+  },
+  {
+    "questionId": "formation-poles-07",
+    "prompt": "Avec quels acteurs le pôle Qualité échange-t-il dans le schéma du support ?",
+    "answer": "Le bureau, le Marketing et l’ActiCo.",
+    "explanation": "Le schéma montre des interactions entre Qualité, bureau, Marketing et ActiCo. La qualité du fonctionnement s’appuie sur des échanges transversaux."
+  },
+  {
+    "questionId": "formation-poles-08",
+    "prompt": "Quel périmètre de communication est attribué au Marketing dans la formation ?",
+    "answer": "La communication interne et externe de la Junior.",
+    "explanation": "Le support présente la stratégie de communication et les échanges auprès de l’école, des professionnels et du Mouvement comme missions du Marketing."
+  },
+  {
+    "questionId": "formation-poles-09",
+    "prompt": "Quel rôle la DSI joue-t-elle auprès des autres pôles ?",
+    "answer": "Faciliter leur travail grâce aux outils numériques et à l’automatisation des tâches répétitives.",
+    "explanation": "La DSI présentée aide les pôles à optimiser leurs processus informatiques, notamment par l’automatisation et le publipostage."
+  },
+  {
+    "questionId": "formation-poles-10",
+    "prompt": "Quels indicateurs de site le support propose-t-il de partager avec Marketing et Qualité ?",
+    "answer": "Les visites et les impressions, pour analyser la visibilité.",
+    "explanation": "Le support cite le nombre de visiteurs et d’impressions. Ils servent à analyser la visibilité ; ils ne sont pas assimilés automatiquement à des ventes."
+  },
+  {
+    "questionId": "formation-sde-01",
+    "prompt": "Quelles informations recueillir pour préparer une proposition commerciale ?",
+    "answer": "Le besoin, les délais, le budget et les contraintes du projet.",
+    "explanation": "Le support demande de recueillir les éléments utiles au cadrage puis d’en rédiger un compte rendu, afin de construire une proposition cohérente."
+  },
+  {
+    "questionId": "formation-sde-02",
+    "prompt": "Pourquoi compléter les échanges avant de finaliser une proposition lorsque le besoin reste flou ?",
+    "answer": "Pour clarifier le périmètre et les attentes avant de prendre des engagements.",
+    "explanation": "Le support prévoit une deuxième réunion si nécessaire. Mieux comprendre le besoin permet d’éviter une proposition construite sur des hypothèses non partagées."
+  },
+  {
+    "questionId": "formation-sde-03",
+    "prompt": "Pourquoi la rentabilité ne suffit-elle pas à rendre une étude acceptable ?",
+    "answer": "Une étude doit aussi présenter une valeur pédagogique, avec analyse ou réflexion liées aux enseignements.",
+    "explanation": "La valeur pédagogique et la réflexion intellectuelle sont des conditions du modèle. La rentabilité commerciale ne remplace pas ce contrôle déontologique."
+  },
+  {
+    "questionId": "formation-sde-04",
+    "prompt": "Quel diagnostic de capacité doit précéder l’engagement sur une étude selon la formation SDE ?",
+    "answer": "Vérifier les ressources humaines et techniques et la complexité du projet.",
+    "explanation": "La formation demande de vérifier les moyens nécessaires et d’évaluer la complexité avant signature, afin d’éviter des engagements irréalistes."
+  },
+  {
+    "questionId": "formation-sde-05",
+    "prompt": "Quel rôle la Junior peut-elle jouer dans la rédaction du cahier des charges ?",
+    "answer": "Aider le client à préciser son besoin pour établir un cadrage partagé.",
+    "explanation": "Le support distingue les clients déjà dotés d’un cahier des charges et ceux qui ont besoin d’aide. Les échanges doivent aboutir à un cadrage exploitable."
+  },
+  {
+    "questionId": "formation-sde-06",
+    "prompt": "Quelle préparation renforce la qualité d’un rendez-vous client selon le support SDE ?",
+    "answer": "Maîtriser le projet, la proposition et ses contraintes techniques et logistiques.",
+    "explanation": "S’approprier le projet et connaître ses contraintes permet d’être acteur du rendez-vous et de formuler des propositions adaptées."
+  },
+  {
+    "questionId": "formation-sde-07",
+    "prompt": "Que doit montrer une présentation de la méthodologie d’étude dans la propale ?",
+    "answer": "Les phases, les actions prévues et les livrables correspondants.",
+    "explanation": "La formation associe la méthodologie aux grandes phases, aux actions et aux productions attendues pour expliquer la démarche et justifier le travail proposé."
+  },
+  {
+    "questionId": "formation-sde-08",
+    "prompt": "À quoi sert la slide de contexte d’une proposition commerciale selon la formation SDE ?",
+    "answer": "Montrer la compréhension de l’activité, du problème et des objectifs du prospect.",
+    "explanation": "Le contexte retrace la prise de besoin et permet de formuler une problématique globale et des objectifs précis pour guider la proposition."
+  },
+  {
+    "questionId": "formation-sde-09",
+    "prompt": "Quelle présentation du budget d’étude est recommandée dans la formation SDE ?",
+    "answer": "Détailler de manière transparente les postes de dépenses.",
+    "explanation": "Le support insiste sur la transparence du budget et la prise en compte des dépenses, des intervenants et des besoins éventuels de sous-traitance."
+  },
+  {
+    "questionId": "formation-sde-10",
+    "prompt": "Quel principe de suivi évite de poursuivre l’étude sur une compréhension incertaine du besoin ?",
+    "answer": "Clarifier les attentes avec le client avant de poursuivre sur une hypothèse.",
+    "explanation": "La formation recommande de solliciter le client en cas de doute ou de problème, en s’appuyant sur la méthodologie et les actions cadrées au départ."
+  },
+  {
+    "questionId": "formation-ga-01",
+    "prompt": "Quel document définit en priorité la répartition des pouvoirs dans l’association ?",
+    "answer": "Les statuts de la Junior.",
+    "explanation": "Les statuts définissent l’objet, l’organisation et la répartition des pouvoirs de l’association. Le règlement intérieur en précise les modalités d’application."
+  },
+  {
+    "questionId": "formation-ga-02",
+    "prompt": "Les membres doivent pouvoir consulter le règlement intérieur. Quelle pratique est conforme à la fiche Kiwi ?",
+    "answer": "Le rendre accessible en permanence aux membres.",
+    "explanation": "Kiwi demande un accès permanent aux statuts et au RI, ainsi que leur transmission avant la signature du bulletin d’adhésion. Un document inaccessible ne permet pas une adhésion éclairée."
+  },
+  {
+    "questionId": "formation-ga-03",
+    "prompt": "À quoi sert le classeur d’association présenté dans la formation GA ?",
+    "answer": "Conserver les traces des événements et décisions de la vie associative.",
+    "explanation": "Le support cite les comptes rendus et procès-verbaux comme mémoire associative, utile au suivi de la structure et à la passation."
+  },
+  {
+    "questionId": "formation-ga-04",
+    "prompt": "Quel contenu correspond au dossier de suivi décrit dans la formation GA ?",
+    "answer": "L’historique des statuts, des RI et des justificatifs officiels de déclaration.",
+    "explanation": "Ce dossier rassemble les versions des documents officiels et leurs récépissés pour conserver un historique chronologique de l’association."
+  },
+  {
+    "questionId": "formation-ga-05",
+    "prompt": "Quel dispositif facilite le traitement des demandes relatives aux données personnelles ?",
+    "answer": "Une procédure claire et un interlocuteur identifié.",
+    "explanation": "Le RGPD implique des mesures concrètes et une documentation permettant de démontrer leur application. Les demandes de droits doivent pouvoir être traitées par une procédure définie."
+  },
+  {
+    "questionId": "formation-ga-06",
+    "prompt": "Quel est l’objet du droit de rectification des données personnelles ?",
+    "answer": "Corriger des données personnelles inexactes ou incomplètes.",
+    "explanation": "Le droit de rectification permet de demander la correction de données personnelles inexactes. Il figure parmi les droits à présenter aux personnes concernées."
+  },
+  {
+    "questionId": "formation-ga-07",
+    "prompt": "Quel est l’objet du droit d’accès aux données personnelles ?",
+    "answer": "Permettre à une personne de connaître les données que la Junior traite à son sujet et d’y accéder.",
+    "explanation": "Le droit d’accès porte sur les données de la personne concernée. Il ne donne pas un droit général à consulter les données des autres membres."
+  },
+  {
+    "questionId": "formation-ga-08",
+    "prompt": "Pour déterminer comment convoquer un CA de JLE, quel cadre doit être consulté ?",
+    "answer": "Les statuts et le RI applicables à cette instance.",
+    "explanation": "Les conditions de convocation et de tenue des réunions dépendent des statuts et du RI. Une habitude évoquée en formation ne remplace pas les règles applicables."
+  },
+  {
+    "questionId": "formation-ga-09",
+    "prompt": "Pourquoi relever les présences et les procurations au début d’une AG ?",
+    "answer": "Pour vérifier le quorum selon les règles de l’instance.",
+    "explanation": "La feuille de présence distingue les membres présents, représentés et absents. Elle permet de contrôler le quorum avant les délibérations."
+  },
+  {
+    "questionId": "formation-ga-10",
+    "prompt": "Quel contenu rend un compte rendu de CA exploitable pour la passation ?",
+    "answer": "Les points traités, les décisions et les résultats des votes.",
+    "explanation": "Le compte rendu ou procès-verbal conserve une trace des échanges et décisions. Les résultats des votes permettent de documenter ce qui a effectivement été adopté."
+  },
+  {
+    "questionId": "formation-legal-01",
+    "prompt": "Pourquoi la seule recherche de chiffre d’affaires ne suffit-elle pas à définir une mission de Junior ?",
+    "answer": "La mission doit aussi permettre une montée en compétences liée aux enseignements.",
+    "explanation": "Le modèle repose sur des études à caractère pédagogique, en lien avec les enseignements. La dimension économique ne supprime pas ces conditions."
+  },
+  {
+    "questionId": "formation-legal-02",
+    "prompt": "Quel risque l’autonomie de l’intervenant doit-elle prévenir ?",
+    "answer": "Un lien de subordination incompatible avec le modèle Junior.",
+    "explanation": "Kiwi décrit le contrôle des horaires et du lieu de travail comme des indices de subordination. L’accompagnement ne doit pas devenir un pouvoir de direction sur l’intervenant."
+  },
+  {
+    "questionId": "formation-legal-03",
+    "prompt": "Quel mode de suivi préserve le mieux l’autonomie de l’intervenant ?",
+    "answer": "Échanger sur les livrables et les difficultés sans lui imposer un fonctionnement salarié.",
+    "explanation": "La Junior doit accompagner la qualité de l’étude tout en évitant une subordination du client ou de la Junior envers l’intervenant."
+  },
+  {
+    "questionId": "formation-legal-04",
+    "prompt": "Qu’est-ce qui justifie le lien pédagogique d’une prestation ?",
+    "answer": "Le lien avec les enseignements effectivement suivis et évalués par l’intervenant, et non le seul métier d’un alumni.",
+    "explanation": "La formation signale cette confusion. La vérification porte sur les enseignements suivis et évalués de l’intervenant, pas seulement sur les parcours des diplômés."
+  },
+  {
+    "questionId": "formation-legal-05",
+    "prompt": "Quelles caractéristiques d’un livrable traduisent la dimension pédagogique de l’étude ?",
+    "answer": "Un livrable personnalisé résultant d’un travail d’analyse de l’intervenant.",
+    "explanation": "Le caractère pédagogique suppose une réflexion intellectuelle et une étude personnalisée permettant la montée en compétences."
+  },
+  {
+    "questionId": "formation-legal-06",
+    "prompt": "À quelle condition une phase sans analyse propre peut-elle s’intégrer à l’étude ?",
+    "answer": "Elle doit être nécessaire à la phase apportant l’analyse ou la réflexion.",
+    "explanation": "Kiwi autorise certaines phases sans plus-value propre lorsqu’elles sont nécessaires à une phase d’analyse ou de réflexion. La facturation seule ne suffit pas."
+  },
+  {
+    "questionId": "formation-legal-07",
+    "prompt": "Le support Cadre légal utilise un moyen mnémotechnique sur les droits RGPD. Comment l’employer correctement ?",
+    "answer": "Comme une aide mémoire, en consultant la liste complète des droits et leurs conditions.",
+    "explanation": "Kiwi cite notamment accès, rectification, effacement, opposition, limitation et portabilité. Un moyen mnémotechnique ne constitue pas une liste exhaustive des obligations."
+  },
+  {
+    "questionId": "formation-legal-08",
+    "prompt": "Que recouvre la cohérence des documents client et intervenant ?",
+    "answer": "La compatibilité de leurs missions, périmètres, délais et JEH au fil de l’étude.",
+    "explanation": "La déontologie exige des documents complets et cohérents dans leur contenu et leur ordre. Les missions contractualisées ne doivent pas se contredire."
+  },
+  {
+    "questionId": "formation-legal-09",
+    "prompt": "Quelle présentation commerciale respecte la transparence attendue d’une Junior ?",
+    "answer": "Indiquer clairement la dimension étudiante de la structure et de ses intervenants.",
+    "explanation": "Kiwi demande une communication transparente sur le statut étudiant et les possibilités de la Junior, avec un vocabulaire qui ne déforme pas le modèle."
+  },
+  {
+    "questionId": "formation-legal-10",
+    "prompt": "Quelle publicité est conforme au principe de communication non agressive ?",
+    "answer": "Présenter ses compétences sans comparaison directe dénigrante avec une autre structure.",
+    "explanation": "La communication doit être transparente et non agressive. Kiwi exclut les comparaisons directes avec d’autres entreprises ou Juniors dans la prospection."
+  },
+  {
+    "questionId": "formation-tresorerie-01",
+    "prompt": "Quelle mission appartient au pôle Trésorerie dans la formation interne ?",
+    "answer": "Tenir la comptabilité et suivre le budget prévisionnel.",
+    "explanation": "La formation associe gestion des fonds, factures, BV, déclaratifs, comptabilité et budget aux missions de la trésorerie."
+  },
+  {
+    "questionId": "formation-tresorerie-02",
+    "prompt": "Quel intérêt présente un budget prévisionnel suivi pendant le mandat ?",
+    "answer": "Anticiper les dépenses et comparer les réalisations aux prévisions.",
+    "explanation": "Le support décrit un outil de pilotage régulièrement mis à jour. Un budget permet d’anticiper et d’analyser des écarts ; il n’est pas une comptabilité des réalisations."
+  },
+  {
+    "questionId": "formation-tresorerie-03",
+    "prompt": "Pourquoi associer les autres pôles à la préparation du budget de la Junior ?",
+    "answer": "Pour intégrer leurs projets et leurs dépenses prévus.",
+    "explanation": "Les besoins des pôles alimentent les prévisions. Leur participation aide à construire un budget cohérent avec les actions envisagées."
+  },
+  {
+    "questionId": "formation-tresorerie-04",
+    "prompt": "Demander un acompte est-il obligatoire pour toute étude ?",
+    "answer": "Non, il est fortement recommandé et dépend des modalités convenues.",
+    "explanation": "La fiche Kiwi indique que l’acompte n’est pas obligatoire mais fortement recommandé. Son montant doit être adapté au contexte et aux modalités de paiement."
+  },
+  {
+    "questionId": "formation-tresorerie-06",
+    "prompt": "Quelles conditions encadrent l’émission normale d’un BV ?",
+    "answer": "Un dossier complet et à jour, le PVR signé et la facture correspondante émise et payée.",
+    "explanation": "Le contrôle est cumulatif. L’encaissement d’un acompte ne valide pas à lui seul les travaux à rétribuer."
+  },
+  {
+    "questionId": "formation-tresorerie-08",
+    "prompt": "Pourquoi le résultat du mandat ne peut-il pas être lu simplement comme les entrées moins les sorties du compte bancaire ?",
+    "answer": "Le résultat compare les produits et charges de l’exercice, distincts des encaissements et décaissements.",
+    "explanation": "La comptabilité rattache les produits et charges aux exercices concernés. Les flux de trésorerie ne se confondent donc pas avec le résultat comptable."
+  },
+  {
+    "questionId": "formation-tresorerie-09",
+    "prompt": "Quelle information permet de retrouver le justificatif d’une écriture comptable ?",
+    "answer": "La référence de la pièce comptable associée.",
+    "explanation": "Une ligne comptable comporte une référence de pièce, un libellé, un compte, une date et un débit ou crédit. La référence permet de relier l’écriture à sa source."
+  },
+  {
+    "questionId": "formation-tresorerie-10",
+    "prompt": "Quel est l’objectif d’un rapprochement bancaire dans la formation Trésorerie ?",
+    "answer": "Expliquer les écarts entre la comptabilité et le relevé bancaire.",
+    "explanation": "L’ERB vérifie la cohérence entre le compte bancaire et la comptabilité en identifiant les différences et leur explication, sans effacer arbitrairement les opérations."
+  },
+  {
+    "questionId": "formation-prog-01",
+    "prompt": "Dans le récapitulatif ProG, quel usage du processus qualité aide les futurs mandats ?",
+    "answer": "Tenir à jour les processus de chaque pôle.",
+    "explanation": "Le support historique présente la mise à jour des processus comme un levier de qualité. Le principe reste utile pour transmettre les façons de travailler."
+  },
+  {
+    "questionId": "formation-prog-02",
+    "prompt": "Le support ProG cite la récolte d’indicateurs. Quelle étape donne du sens aux données collectées ?",
+    "answer": "Les interpréter et les présenter pour orienter les décisions.",
+    "explanation": "Le rôle décrit ne s’arrête pas à la collecte : il comprend l’interprétation et la présentation des indicateurs pour comprendre le fonctionnement."
+  },
+  {
+    "questionId": "formation-prog-03",
+    "prompt": "Quel intérêt d’un audit blanc est présenté dans le récapitulatif ProG ?",
+    "answer": "Repérer en amont des points à corriger dans les pôles.",
+    "explanation": "Un audit blanc sert à préparer la structure et à repérer ses écarts avant l’audit. Il ne vaut pas validation par la CNJE."
+  },
+  {
+    "questionId": "formation-prog-04",
+    "prompt": "Dans le support ProG, le chef de projet fait le lien entre quels acteurs pendant l’étude ?",
+    "answer": "Le client et l’intervenant qui réalise le projet.",
+    "explanation": "Le suivi d’études relie les attentes du client au travail de l’intervenant, afin de guider le déroulement vers le résultat cadré."
+  },
+  {
+    "questionId": "formation-prog-05",
+    "prompt": "Quel objectif justifie le suivi du projet par la Junior selon le récapitulatif ProG ?",
+    "answer": "Accompagner le déroulement pour rapprocher le livrable du besoin convenu.",
+    "explanation": "Le suivi décrit dans le support vise un accompagnement du projet et de la relation client, plutôt qu’une simple mise en relation initiale."
+  },
+  {
+    "questionId": "formation-prog-06",
+    "prompt": "Quelle mission de prospection appartient au développement commercial ?",
+    "answer": "Créer des contacts avec des prospects puis en assurer le suivi.",
+    "explanation": "Le support évoque les salons, événements, appels et mailings comme occasions de prospection et de développement de l’activité commerciale."
+  },
+  {
+    "questionId": "formation-prog-07",
+    "prompt": "Pourquoi soigner le premier contact commercial, selon le rôle décrit dans le support ProG ?",
+    "answer": "Il contribue à l’image de la Junior auprès des prospects.",
+    "explanation": "Le développement commercial est souvent le premier interlocuteur du prospect. La qualité de cet échange influence l’image et la relation professionnelle."
+  },
+  {
+    "questionId": "formation-prog-08",
+    "prompt": "Quelle mission du Marketing contribue à la cohérence visuelle dans le support ProG ?",
+    "answer": "Gérer la charte graphique et les supports de communication.",
+    "explanation": "Le support rattache la charte graphique, les réseaux et les supports au travail sur l’image de la Junior. Il ne s’agit pas d’une compétence juridique de décision."
+  },
+  {
+    "questionId": "formation-prog-09",
+    "prompt": "Quel intérêt de la capitalisation entre mandats est formulé dans le support ProG ?",
+    "answer": "Transmettre les acquis pour progresser sans perdre l’expérience accumulée.",
+    "explanation": "Le texte de stratégie du support relie la progression à la capitalisation et à la transmission des acquis des mandats successifs."
+  },
+  {
+    "questionId": "formation-prog-10",
+    "prompt": "Quelle combinaison correspond à la mission décrite dans le récapitulatif ProG ?",
+    "answer": "Faire monter les étudiants en compétences tout en accompagnant les professionnels.",
+    "explanation": "Le support associe la montée en compétences, l’accompagnement des professionnels et l’implication dans le Mouvement. Il s’agit d’une formulation historique de mission, pas d’un objectif chiffré actuel."
+  }
+]

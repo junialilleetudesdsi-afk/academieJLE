@@ -72,13 +72,13 @@ test('Les sources de transition sont accessibles et chaque page de formation est
  }
 });
 
-test('Les nouveaux cas sont notés ; une série courte diversifie les familles en quiz et cartes',()=>{
+test('Les nouveaux cas restent notés dans les quiz et sont exclus des flashcards',()=>{
  for(let i=0;i<15;i++){
-  for(const selected of [selectQuestions(batch,'Quiz express'),selectFlashcards(batch,20)]){
+  for(const selected of [selectQuestions(batch,'Quiz express')]){
    assert.equal(new Set(selected.map(q=>q.family)).size,selected.length);
    assert.equal(grade(catalog.questions,selected.map(q=>({questionId:q.id,answer:q.correctAnswer}))).score,selected.length);
   }
  }
- const all=selectFlashcards(batch,batch.length);assert.equal(all.length,batch.length);assert.equal(new Set(all.map(q=>q.id)).size,batch.length);
- const retry=selectFlashcards(batch.slice(0,3),3);assert.equal(retry.length,3);
+ assert.deepEqual(selectFlashcards(batch,batch.length),[]);
+ assert.deepEqual(selectFlashcards(batch.map(q=>({...q,kind:'notion'})),20),[]);
 });
