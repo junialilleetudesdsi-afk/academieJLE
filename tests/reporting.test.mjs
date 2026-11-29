@@ -12,3 +12,8 @@ test('Courbes : aucune liaison artificielle entre des semaines sans notes',()=>{
 test('Semaines civiles : fin du dimanche, y compris changement de mois, année et heure',()=>{
  assert.equal(weekEnd('2026-12-28'),'2027-01-03');assert.equal(weekEnd('2026-03-23'),'2026-03-29');assert.equal(weekEnd('2026-10-19'),'2026-10-25');
 });
+test('Sélection hebdomadaire : seuls les lundis réels au format date sont acceptés',async()=>{
+ const {validReportWeek}=await import('../lib/report-week.mjs');
+ for(const week of ['2026-11-16','2026-03-23','2026-10-19','2026-12-28'])assert.equal(validReportWeek(week),true);
+ for(const week of [null,'','2026-11-17','2026-02-30','2026-11-16T00:00:00Z','2026-1-1',"2026-11-16' OR 1=1"])assert.equal(validReportWeek(week),false);
+});

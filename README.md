@@ -122,3 +122,10 @@ Les membres voient uniquement des agrégats par pôle. Les résultats individuel
 ## Affichage mobile
 
 Le menu est un panneau déroulant avec bouton de fermeture, fond de fermeture, fermeture par Échap et retour au bouton d'ouverture. Il maintient le focus clavier et bloque le défilement de la page en arrière-plan. Le bandeau de navigation reste accessible en haut de l'écran. L'ordre des onglets est identique sur ordinateur et téléphone. Les commandes tactiles principales mesurent au moins 44 px. Les graphiques adaptent leur largeur et le nombre de dates affichées ; la matrice et les tableaux larges défilent dans leur propre cadre. Sur téléphone, les process s'ouvrent en liste, avec la carte toujours disponible.
+
+
+## Détail individuel dans les comparaisons
+
+Dans Résultats → Comparaison, les administrateurs peuvent survoler une barre pour afficher tous les membres du pôle et leurs tests, questions et taux de réussite sur la semaine sélectionnée. Un clic garde le panneau ouvert ; il est aussi accessible au clavier et par appui sur téléphone. Les membres sans résultat apparaissent avec zéro test et un taux absent. Le changement de semaine ferme le panneau ; les requêtes interrompues ne remplacent pas les données de la nouvelle sélection.
+
+L’API `/api/activity/members` exige le rôle administrateur en base avant toute lecture et valide un lundi réel ainsi que le pôle. Les bornes de semaine utilisent Europe/Paris, y compris aux changements d’heure. La requête paramétrée renvoie uniquement nom, poste et agrégats de la semaine, sans e-mail, réponses détaillées ni données d’authentification. Les membres ordinaires conservent uniquement les agrégats des pôles.
