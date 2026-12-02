@@ -106,3 +106,9 @@ button:disabled{cursor:default}
 @media(max-width:380px){.quiz-session .options:not(.binary-options){grid-template-columns:1fr}.quiz-footer{grid-template-areas:'controls controls' 'numbers numbers' 'exit exit'}.training-modes{gap:10px}}
 @media(max-height:650px){.quiz-reading{padding:16px 0;gap:16px}.quiz-session{min-height:0}.flash-workspace .flashcard{min-height:140px;padding:20px}.training-active .flash-workspace{gap:10px}}
 
+
+.quiz-session .quiz-feedback{margin:0;padding:16px 18px;font-size:1rem}
+.quiz-feedback p{margin:6px 0;font-size:1rem;line-height:1.55;color:#415466}
+.quiz-feedback summary{cursor:pointer;font-size:.875rem;width:fit-content;padding:6px 0}
+.quiz-reading:has(.quiz-feedback){gap:18px;padding:20px 0}
+@media(max-width:760px){.quiz-session .quiz-feedback{padding:12px}.quiz-reading:has(.quiz-feedback){gap:12px;padding:14px 0}}
