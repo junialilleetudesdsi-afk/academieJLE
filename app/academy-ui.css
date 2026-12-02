@@ -58,3 +58,15 @@ main:has(.process-explorer) .page-heading{margin-bottom:10px}
 .map-group a{font-size:14px;min-height:36px}
 @media(min-width:761px) and (max-width:1200px){.map-groups{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){main:has(.process-explorer){padding-top:12px}.process-quick-links a{flex:1;font-size:13px}.process-list-grid{gap:14px}}
+
+/* Compact training entry and sidebar reminder. */
+main:has(.practice-tabs){padding-top:16px}
+main:has(.practice-tabs) .page-heading{margin-bottom:14px}
+main:has(.practice-tabs) .page-heading h1{margin:0}
+.practice-tabs{margin-bottom:16px}
+.sidebar .sidebar-bottom .help{padding:12px;display:grid;grid-template-columns:20px minmax(0,1fr);gap:6px 8px;align-items:center;text-align:left}
+.sidebar .help>svg{width:20px;height:20px;margin:0}
+.sidebar .help h3{margin:0;font-size:14px;line-height:1.4}
+.sidebar .help p{grid-column:1/-1;margin:0;font-size:12px;line-height:1.45}
+.sidebar .help button{grid-column:1/-1;min-height:32px;justify-content:center;font-size:12px;padding:4px 0}
+@media(max-width:760px){main:has(.practice-tabs){padding-top:12px}main:has(.practice-tabs) .page-heading{margin-bottom:12px}}
