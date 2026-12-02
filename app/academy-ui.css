@@ -70,3 +70,15 @@ main:has(.practice-tabs) .page-heading h1{margin:0}
 .sidebar .help p{grid-column:1/-1;margin:0;font-size:12px;line-height:1.45}
 .sidebar .help button{grid-column:1/-1;min-height:32px;justify-content:center;font-size:12px;padding:4px 0}
 @media(max-width:760px){main:has(.practice-tabs){padding-top:12px}main:has(.practice-tabs) .page-heading{margin-bottom:12px}}
+
+/* Navigation owns sign-out; desktop content needs no duplicate top bar. */
+.workspace>header,.workspace:has(.training-active)>header{display:none}
+.workspace>main{padding-top:18px}
+.workspace>main .page-heading{margin-bottom:16px}
+.workspace>main .page-heading h1{margin-top:0}
+.sidebar .sidebar-bottom{margin-top:auto}
+.sidebar-signout{display:flex;align-items:center;justify-content:center;gap:10px;flex-shrink:0;width:100%;margin-top:auto;padding:12px 8px;min-height:44px;background:transparent;color:var(--navy);font-size:14px;border-radius:8px}
+.sidebar-signout:hover{background:#edf2f6}
+.sidebar .sidebar-bottom:not([hidden])+.sidebar-signout{margin-top:10px}
+@media(max-height:820px){.sidebar .sidebar-bottom+.sidebar-signout{margin-top:auto}}
+@media(max-width:760px){.workspace>header,.workspace:has(.training-active)>header{display:flex;height:48px;background:transparent;border:0;padding:0 12px}.workspace>header .header-path{display:none}.workspace>main{padding-top:8px}.sidebar-signout{margin-top:auto}}
