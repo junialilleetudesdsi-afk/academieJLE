@@ -82,3 +82,21 @@ main:has(.practice-tabs) .page-heading h1{margin:0}
 .sidebar .sidebar-bottom:not([hidden])+.sidebar-signout{margin-top:10px}
 @media(max-height:820px){.sidebar .sidebar-bottom+.sidebar-signout{margin-top:auto}}
 @media(max-width:760px){.workspace>header,.workspace:has(.training-active)>header{display:flex;height:48px;background:transparent;border:0;padding:0 12px}.workspace>header .header-path{display:none}.workspace>main{padding-top:8px}.sidebar-signout{margin-top:auto}}
+
+/* Shared page rhythm: use the screen without oversized introductory gaps. */
+.workspace>main:not(.training-active){max-width:1600px;padding:18px clamp(18px,2.4vw,36px) 28px}
+.workspace>main>.page-heading{margin:0 0 18px}
+.workspace>main>.page-heading h1{margin:0;font-size:clamp(24px,2vw,28px);line-height:1.3}
+.workspace>main>.page-heading+.section-title{margin:0 0 16px}
+.workspace>main>.page-heading+.library,.workspace>main>.page-heading+.setup{margin-top:0}
+.report-toolbar{margin-bottom:18px}
+.report-week{margin:16px 0}
+.report-legend{margin:18px 0}
+.formation-reader{margin-top:16px}
+.reader-toolbar{margin:14px 0}
+.admin-tabs{margin-bottom:16px}
+.admin-banner{margin-bottom:16px;padding:18px 22px}
+.dashboard-home .section-title{margin:22px 0 14px}
+.dashboard-ranking{margin-top:22px}
+.topic-progress,.report-grid{gap:18px}
+@media(max-width:760px){.workspace>main:not(.training-active){padding:8px 14px 20px}.workspace>main>.page-heading{margin-bottom:14px}.admin-banner{padding:16px}.report-toolbar{margin-bottom:16px}.report-grid{gap:16px}}
