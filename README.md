@@ -141,3 +141,9 @@ Méthode, sources et limites : [revue du lot](docs/question-batch-2026-11-29.md)
 `content/flashcards.json` contient 253 cartes de notions, rédigées séparément des 1 770 QCM. Le recto interroge une règle, une définition ou une formule ; le verso donne une réponse autonome et une précision. Aucun nouveau QCM ne devient automatiquement une carte. Les cas concrets, calculs d’application et diagnostics croisés restent dans les quiz. Les cartes gardent les références Kiwi et les pages de formation des questions sources.
 
 Reconstruction : `python scripts/build-flashcards.py`. Le registre référence des questions précises, avec reformulation du recto et du verso lorsque nécessaire ; il ne sélectionne pas de nouvelles questions par mots-clés. Le compteur et « Toutes les notions » utilisent le nombre de cartes de la sélection.
+
+### Quiz classiques et affichage — 2 décembre 2026
+
+Les 700 diagnostics A/B sont retirés des tirages et conservés comme archives pour les résultats antérieurs. Ils réutilisaient 224 décisions distinctes, désormais proposées comme questions indépendantes Oui/Non avec leurs explications et sources. La banque compte 1 294 questions actives ; les archives ne sont pas de nouvelles questions disponibles. Reconstruction : `python scripts/questions/build.py` applique aussi cette conversion.
+
+La question et ses choix sont affichés côte à côte sur ordinateur et empilés sur smartphone, sans zone de lecture à hauteur imposée. La correction s’ouvre séparément. Les flashcards gardent leurs boutons de réponse visibles et proposent les raccourcis Espace (retourner), flèche gauche (à revoir), flèche droite (je savais), uniquement après retournement pour les flèches. Aucun rappel de ces raccourcis n’est affiché. Les raccourcis sont inactifs lorsque la carte est masquée, une source ouverte, ou un champ de saisie utilisé.

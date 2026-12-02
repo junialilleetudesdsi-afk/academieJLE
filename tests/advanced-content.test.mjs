@@ -5,7 +5,7 @@ import {readFileSync} from 'node:fs';
 import {selectQuestions,selectFlashcards,grade} from '../lib/training.mjs';
 const catalog=JSON.parse(readFileSync(new URL('../content/catalog.json',import.meta.url),'utf8'));
 const report=JSON.parse(readFileSync(new URL('../content/question-batch-2026-11-29.json',import.meta.url),'utf8'));
-const batch=catalog.questions.filter(q=>q.batch===report.batch);
+const batch=catalog.questions.filter(q=>q.batch===report.batch&&q.caseKind!=='single');
 const answer=q=>q.options.find(o=>o.id===q.correctAnswer).text;
 const money=n=>new Intl.NumberFormat('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2,useGrouping:false}).format(n)+' €';
 const normalize=s=>s.replace(/[ \u00a0\u202f]/g,'');

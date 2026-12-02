@@ -95,3 +95,7 @@ report={'batch':BATCH,'createdAt':DATE,'added':len(new),'kiwi':1000,'formations'
         'familiesDetail':[{'id':f,'count':sum(q['family']==f for q in new),'articleId':next(q['articleId'] for q in new if q['family']==f)} for f in sorted(set(q['family'] for q in new))]}
 (ROOT/'content/question-batch-2026-11-29.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps({k:v for k,v in report.items() if k!='familiesDetail'},ensure_ascii=False,indent=2))
+
+# La banque publiée utilise désormais les décisions séparées.
+from normalize_cases import normalize
+normalize(ROOT)
